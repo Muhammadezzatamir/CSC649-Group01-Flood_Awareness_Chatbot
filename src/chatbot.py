@@ -29,9 +29,12 @@ def _matches(keyword, message):
     return re.search(pattern, message) is not None
 
 def get_answer(message):
+    """Return the HTML answer for the entry with the most matching keywords."""
     msg = message.lower()
+    best_entry, best_score = None, 0
     for entry in _load_entries():
-        #if any(kw in msg for kw in entry["keywords"]):
-        if any(_matches(kw, msg) for kw in entry["keywords"]):
-            return _to_html(entry)
-    return FALLBACK
+        # Count how many of this entry's keywords appear in the message
+        score = sum(1 for kw in entry["keywords"] if _matches(kw, msg))
+        if score > best_score:
+            best_entry, best_score = entry, score
+    return _to_html(best_entry) if best_entry else FALLBACK
