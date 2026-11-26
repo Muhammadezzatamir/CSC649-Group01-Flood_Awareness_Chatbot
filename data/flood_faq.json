@@ -37,7 +37,7 @@
   },
     {
     "id": "kit",
-    "keywords": ["kit", "beg", "kecemasan", "emergency kit", "barang", "bekalan"],
+    "keywords": ["kit", "beg", "beg kecemasan", "emergency kit", "barang", "bekalan"],
     "title": "Senarai Semak Beg Kecemasan Banjir:",
     "points": [
       "💧 <strong>Air minuman dan makanan</strong> untuk sekurang-kurangnya 72 jam.",
@@ -50,7 +50,7 @@
   },
   {
     "id": "numbers",
-    "keywords": ["nombor", "talian", "hubungi", "call", "hotline", "emergency", "telefon", "nadma", "bomba", "polis", "apm", "999"],
+    "keywords": ["nombor", "talian", "talian kecemasan", "nombor kecemasan", "hubungi", "call", "hotline", "emergency", "telefon", "nadma", "bomba", "polis", "apm", "999"],
     "title": "Talian Penting Semasa Kecemasan Bencana:",
     "points": [
       "🚨 <strong>Talian Kecemasan Malaysia:</strong> <a href='tel:999'>999</a>",
