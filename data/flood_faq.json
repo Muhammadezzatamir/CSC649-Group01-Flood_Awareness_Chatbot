@@ -56,5 +56,35 @@
       "🚨 <strong>Talian Kecemasan Malaysia:</strong> <a href='tel:999'>999</a>",
       "🌐 <strong>Maklumat paras air JPS:</strong> <a href='https://publicinfobanjir.water.gov.my' target='_blank' rel='noopener'>publicinfobanjir.water.gov.my</a>"
     ]
+  },
+    {
+    "id": "warning",
+    "keywords": ["tanda", "amaran", "warning", "paras air", "siren", "hujan lebat", "sign"],
+    "title": "Tanda-Tanda Awal Banjir:",
+    "points": [
+      "🌧️ <strong>Hujan lebat berterusan</strong> di kawasan rendah.",
+      "🌊 <strong>Paras air longkang atau sungai naik mendadak.</strong>",
+      "🔊 <strong>Siren amaran banjir</strong> berbunyi.",
+      "📱 <strong>Amaran cuaca MetMalaysia</strong> (kuning, jingga, merah)."
+    ]
+  },
+  {
+    "id": "pps",
+    "keywords": ["pps", "pusat pemindahan", "evakuasi", "evacuation", "tempat perlindungan", "jkm"],
+    "title": "Panduan Berpindah ke Pusat Pemindahan Sementara (PPS):",
+    "points": [
+      "PPS biasanya dibuka di dewan, sekolah atau balai raya yang diwartakan.",
+      "Bawa beg kecemasan dan daftarkan semua ahli keluarga di kaunter PPS."
+    ]
+  },
+  {
+    "id": "greeting",
+    "keywords": ["hai", "hello", "hi", "salam", "assalamualaikum", "morning", "pagi", "petang"],
+    "text": "Hai! 👋 Saya pembantu maya <strong>FloodAware</strong>. Tanya saya tentang persediaan, keselamatan semasa banjir, atau langkah selepas banjir."
+  },
+  {
+    "id": "thanks",
+    "keywords": ["terima kasih", "thanks", "thank you", "tq", "ok", "okay"],
+    "text": "Sama-sama! 😊 Sentiasa utamakan keselamatan diri dan keluarga."
   }
 ]
