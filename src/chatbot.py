@@ -1,4 +1,5 @@
 import json
+import re
 from pathlib import Path
 
 DATA_FILE = Path(__file__).resolve().parent.parent / "data" / "flood_faq.json"
@@ -20,10 +21,17 @@ def _to_html(entry):
     items = "".join(f"<li>{p}</li>" for p in entry["points"])
     return f"<strong>{entry['title']}</strong><ul>{items}</ul>"
 
+def _matches(keyword, message):
+    kw = re.escape(keyword.lower())
+    # Short keywords (hi, ok, pps) must match as whole words.
+    # Longer ones may match the start of a word (e.g. "banjir" in "banjirnya").
+    pattern = rf"\b{kw}\b" if len(keyword) <= 3 else rf"\b{kw}"
+    return re.search(pattern, message) is not None
 
 def get_answer(message):
     msg = message.lower()
     for entry in _load_entries():
-        if any(kw in msg for kw in entry["keywords"]):
+        #if any(kw in msg for kw in entry["keywords"]):
+        if any(_matches(kw, msg) for kw in entry["keywords"]):
             return _to_html(entry)
     return FALLBACK
