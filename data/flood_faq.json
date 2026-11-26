@@ -1,0 +1,38 @@
+[
+  {
+    "id": "before",
+    "keywords": ["sebelum", "sedia", "persediaan", "prepare", "before", "preparation", "langkah awal", "pelan kecemasan"],
+    "title": "Panduan Persediaan Sebelum Banjir (Before Flood):",
+    "points": [
+      "<strong>Sediakan beg kecemasan:</strong> air bersih, makanan tahan lama, lampu suluh, bateri, ubat asas dan wisel.",
+      "<strong>Lindungi dokumen penting:</strong> simpan MyKad, surat beranak dan geran dalam beg kalis air.",
+      "<strong>Ketahui laluan keluar</strong> dan lokasi PPS terdekat.",
+      "<strong>Bersihkan longkang</strong> di sekeliling rumah.",
+      "<strong>Pantau amaran</strong> MetMalaysia dan portal InfoBanjir JPS."
+    ]
+  },
+  {
+    "id": "during",
+    "keywords": ["semasa", "tengah", "sedang", "during", "happening", "terperangkap", "dalam air"],
+    "title": "Tindakan Penting Semasa Banjir (During Flood):",
+    "points": [
+      "<strong>Pindah segera ke tempat tinggi.</strong> Jangan tunggu air masuk ke rumah.",
+      "<strong>Matikan suis utama elektrik dan gas</strong> jika masih selamat berbuat demikian.",
+      "<strong>JANGAN redah air banjir.</strong> Air deras boleh menumbangkan anda atau menghanyutkan kenderaan.",
+      "<strong>Jauhi tiang dan wayar elektrik</strong> kerana ada risiko renjatan.",
+      "Jika terperangkap, hubungi <strong>999</strong>."
+    ]
+  },
+  {
+    "id": "after",
+    "keywords": ["selepas", "surut", "balik", "after", "recede", "recovery", "kembali", "pembersihan", "cuci"],
+    "title": "Langkah Keselamatan Selepas Banjir (After Flood):",
+    "points": [
+      "<strong>Tunggu pengesahan pihak berkuasa</strong> sebelum pulang ke rumah.",
+      "<strong>Jangan hidupkan elektrik</strong> sebelum diperiksa oleh juruelektrik bertauliah.",
+      "<strong>Waspada haiwan berbisa</strong> seperti ular dan lipan.",
+      "<strong>Pakai but dan sarung tangan getah</strong> semasa membersihkan lumpur.",
+      "<strong>Didihkan air minuman</strong> untuk elak penyakit bawaan air."
+    ]
+  }
+]
