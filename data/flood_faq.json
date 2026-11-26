@@ -34,5 +34,27 @@
       "<strong>Pakai but dan sarung tangan getah</strong> semasa membersihkan lumpur.",
       "<strong>Didihkan air minuman</strong> untuk elak penyakit bawaan air."
     ]
+  },
+    {
+    "id": "kit",
+    "keywords": ["kit", "beg", "kecemasan", "emergency kit", "barang", "bekalan"],
+    "title": "Senarai Semak Beg Kecemasan Banjir:",
+    "points": [
+      "💧 <strong>Air minuman dan makanan</strong> untuk sekurang-kurangnya 72 jam.",
+      "🔦 <strong>Lampu suluh</strong> dan bateri ganti.",
+      "🩹 <strong>Kit pertolongan cemas</strong> dan ubat peribadi.",
+      "📄 <strong>Dokumen penting</strong> dalam beg kalis air.",
+      "🔋 <strong>Powerbank</strong> yang sentiasa dicas.",
+      "📢 <strong>Wisel kecemasan.</strong>"
+    ]
+  },
+  {
+    "id": "numbers",
+    "keywords": ["nombor", "talian", "hubungi", "call", "hotline", "emergency", "telefon", "nadma", "bomba", "polis", "apm", "999"],
+    "title": "Talian Penting Semasa Kecemasan Bencana:",
+    "points": [
+      "🚨 <strong>Talian Kecemasan Malaysia:</strong> <a href='tel:999'>999</a>",
+      "🌐 <strong>Maklumat paras air JPS:</strong> <a href='https://publicinfobanjir.water.gov.my' target='_blank' rel='noopener'>publicinfobanjir.water.gov.my</a>"
+    ]
   }
 ]
