@@ -1,7 +1,7 @@
 /**
  * ============================================================================
- * FLOODAWARE CHATBOT - JAVASCRIPT CONTROLLER (script.js)
- * Khusus untuk fungsi dan logik Chatbot Kesedaran Banjir sahaja.
+ * FLOODAWARE CHATBOT - ADVANCED CONTROLLER (chatbot.js)
+ * Pengendali Khusus Chatbot Bencana Banjir (Interaktif, Kemas & Pintar)
  * ============================================================================
  */
 
@@ -13,109 +13,107 @@
   const input = document.getElementById("messageInput");
   const messages = document.getElementById("messages");
   const clearBtn = document.getElementById("clearChat");
-  const starterPrompts = document.getElementById("starterPrompts");
   const sendButton = form ? form.querySelector(".send-button") : null;
 
-  // Configuration
-  const API_ENDPOINT = "/api/chat"; // Backend endpoint jika disambungkan nanti
+  // Konfigurasi API
+  const API_ENDPOINT = "/api/chat";
   const FALLBACK_ENDPOINT = "/chat";
-  const TYPING_DELAY_MS = 600; // Simulasi masa berfikir jika tiada backend
+  const SIMULATED_DELAY_MS = 550;
 
   /**
-   * Pangkalan Pengetahuan Tempatan (Local Knowledge Base - BM & EN)
-   * Digunakan sebagai fallback sekiranya backend belum disambung atau offline.
+   * Pangkalan Pengetahuan Tempatan (Bilingual - BM & EN)
+   * Menyediakan jawapan berkualiti tinggi dan berstruktur kemas.
    */
-  const localKnowledgeBase = [
+  const floodKnowledge = [
     {
-      keywords: ["sebelum", "sedia", "persediaan", "prepare", "before", "preparation", "langkah awal", "pelan kecemasan"],
-      answer: `<strong>Panduan Persediaan Sebelum Banjir (Before Flood):</strong>
+      terms: ["sebelum", "sedia", "persediaan", "prepare", "before", "preparation", "awal", "checklist", "senarai semak"],
+      answer: `<strong>Panduan Persediaan Awal Sebelum Banjir:</strong>
 <ul>
-  <li><strong>Sediakan Beg Kecemasan (Ready-to-Go Bag):</strong> Simpan air minuman bersih, makanan tahan lama, lampu suluh, bateri tambahan, ubat asas dan wisel.</li>
-  <li><strong>Lindungi Dokumen Penting:</strong> Masukkan surat beranak, kad pengenalan, geran dan dokumen penting ke dalam fail atau beg kalis air.</li>
-  <li><strong>Ketahui Laluan & Pusat Pemindahan:</strong> Kenal pasti Pusat Pemindahan Sementara (PPS) terdekat dan laluan keluar selamat dari kawasan rumah anda.</li>
-  <li><strong>Periksa Sistem Saliran:</strong> Bersihkan longkang di sekeliling rumah agar air mengalir lancar.</li>
-  <li><strong>Pantau Amaran Cuaca:</strong> Ikuti laporan MetMalaysia dan amaran aras air sungai dari portal InfoBanjir JPS.</li>
+  <li>🎒 <strong>Sediakan Beg Kecemasan (Grab Bag):</strong> Pastikan mengandungi air mineral, makanan tahan lama, lampu suluh, wisel, dan ubat asas.</li>
+  <li>📄 <strong>Lindungi Dokumen Penting:</strong> Simpan MyKad, sijil lahir, geran dan pasport dalam beg kalis air di tempat tinggi.</li>
+  <li>📍 <strong>Ketahui Lokasi PPS:</strong> Kenal pasti Pusat Pemindahan Sementara (PPS) terdekat dan laluan keluar yang tidak mudah dinaiki air.</li>
+  <li>🔌 <strong>Peralatan Rumah:</strong> Alihkan peralatan elektrik, perabot dan barangan berharga ke tingkat atas rumah.</li>
+  <li>📱 <strong>Pantau Laporan Cuaca:</strong> Ikuti amaran MetMalaysia dan paras air sungai melalui portal rasmi <em>Public InfoBanjir JPS</em>.</li>
 </ul>`
     },
     {
-      keywords: ["semasa", "tengah", "sedang", "during", "happening", "terperangkap", "dalam air"],
-      answer: `<strong>Tindakan Penting Semasa Banjir (During Flood):</strong>
+      terms: ["semasa", "sedang", "tengah", "during", "air naik", "terperangkap", "kritikal", "happening"],
+      answer: `<strong>Langkah Keselamatan Semasa Banjir Berlaku:</strong>
 <ul>
-  <li><strong>Pindah Segera ke Tempat Tinggi:</strong> Jangan tunggu sehingga air mencecah paras lantai rumah sebelum berpindah.</li>
-  <li><strong>Putuskan Bekalan Elektrik & Gas:</strong> Matikan suis utama elektrik dan injap gas dapur jika masih selamat untuk berbuat demikian.</li>
-  <li><strong>JANGAN Redah Air Banjir:</strong> Elakkan memandu atau berjalan meredah air deras. Air sedalam 15cm boleh menumbangkan anda, dan 30cm boleh menghanyutkan kenderaan.</li>
-  <li><strong>Jauhi Tiang & Wayar Elektrik:</strong> Waspada risiko renjatan arus elektrik di dalam air.</li>
-  <li><strong>Talian Kecemasan:</strong> Jika terperangkap dan memerlukan bot penyelamat, segera hubungi <strong>999</strong> atau talian bilik gerakan bencana APM / Bomba.</li>
+  <li>🔺 <strong>Pindah Segera ke Tempat Tinggi:</strong> Jangan tunggu sehingga air mencecah paras lantai rumah sebelum berpindah.</li>
+  <li>⚡ <strong>Matikan Bekalan Elektrik & Gas:</strong> Tutup suis utama (main switch) dan injap tong gas dapur jika masih selamat.</li>
+  <li>🚫 <strong>JANGAN Redah Air Deras:</strong> Jangan memandu atau berjalan meredah air banjir. Arus sederas 15 cm sudah mampu menumbangkan orang dewasa.</li>
+  <li>⚠️ <strong>Jauhi Tiang & Wayar Elektrik:</strong> Elakkan tiang elektrik tumbang atau kabel yang terendam dalam air bagi mengelakkan renjatan.</li>
+  <li>📞 <strong>Kecemasan Terdesak:</strong> Jika terperangkap dan memerlukan bot penyelamat, segera hubungi <strong>999</strong> atau bilik gerakan APM / Bomba.</li>
 </ul>`
     },
     {
-      keywords: ["selepas", "surut", "balik", "after", "recede", "recovery", "kembali", "pembersihan", "cuci"],
-      answer: `<strong>Langkah Keselamatan Selepas Banjir (After Flood / Recovery):</strong>
+      terms: ["selepas", "surut", "balik", "after", "recede", "recovery", "cuci", "pembersihan", "kembali"],
+      answer: `<strong>Langkah Pemulihan Selepas Banjir Surut:</strong>
 <ul>
-  <li><strong>Tunggu Pengesahan Pihak Berkuasa:</strong> Hanya pulang ke rumah selepas pihak berkuasa mengesahkan kawasan tersebut selamat.</li>
-  <li><strong>Periksa Pendawaian Elektrik:</strong> Jangan hidupkan suis elektrik atau perkakasan sebelum diperiksa oleh juruelektrik bertauliah.</li>
-  <li><strong>Waspada Haiwan Berbisa:</strong> Ular, lipan dan kala jengking sering mencari perlindungan di celah almari atau bumbung rumah.</li>
-  <li><strong>Pakai Peralatan Perlindungan:</strong> Gunakan but getah dan sarung tangan getah semasa kerja pembersihan sisa lumpur.</li>
-  <li><strong>Air Minum Bersih:</strong> Didihkan air minuman atau gunakan air botol untuk mengelakkan penyakit bawaan air seperti taun dan kencing tikus (leptospirosis).</li>
+  <li>✅ <strong>Tunggu Kebenaran Pihak Berkuasa:</strong> Hanya pulang ke rumah apabila pihak berkuasa mengumumkan keadaan benar-benar selamat.</li>
+  <li>🔌 <strong>Pemeriksaan Pendawaian Elektrik:</strong> Jangan hidupkan suis elektrik atau perkakas yang ditenggelami air sehingga diperiksa oleh juruelektrik bertauliah.</li>
+  <li>🐍 <strong>Awas Haiwan Berbisa:</strong> Ular dan serangga berbisa kerap bersembunyi di celah perabot atau ruang gelap selepas banjir.</li>
+  <li>🧤 <strong>Peralatan Perlindungan Diri:</strong> Pakai but getah tebal dan sarung tangan semasa aktiviti mencuci lumpur.</li>
+  <li>💧 <strong>Kebersihan Air & Makanan:</strong> Buang makanan yang tercemar dengan air banjir dan masak air sehingga mendidih bagi mengelakkan leptospirosis (kencing tikus).</li>
 </ul>`
     },
     {
-      keywords: ["kit", "beg", "kecemasan", "emergency kit", "barang", "bekalan"],
-      answer: `<strong>Senarai Semak Beg Kecemasan Banjir (Grab Bag):</strong>
+      terms: ["beg", "kit", "grab bag", "barang", "bekalan", "emergency kit"],
+      answer: `<strong>Senarai Semak Beg Kecemasan 72 Jam (Grab Bag):</strong>
 <ul>
-  <li>💧 <strong>Air Minuman & Makanan:</strong> Bekalan sekurang-kurangnya untuk 72 jam (biskut, tin bertutup tarik).</li>
-  <li>🔦 <strong>Lampu Suluh & Bateri Ganti:</strong> Serta lampu kecemasan atau lilin.</li>
-  <li>🩹 <strong>Kit Pertolongan Cemas & Ubat Peribadi:</strong> Termasuk ubat preskripsi penyakit kronik (cth: kencing manis, darah tinggi).</li>
-  <li>📄 <strong>Dokumen Penting (Kalis Air):</strong> Salinan MyKad, pasport, geran, sijil lahir.</li>
-  <li>🔋 <strong>Powerbank & Kabel Pengecas:</strong> Pastikan sentiasa dicas penuh.</li>
-  <li>👕 <strong>Pakaian Ganti & Selimut Ringan.</strong></li>
-  <li>📢 <strong>Wisel Kecemasan:</strong> Sangat penting untuk menarik perhatian anggota penyelamat jika terperangkap.</li>
+  <li>💧 <strong>Air Minuman:</strong> Sekurang-kurangnya 3 liter seorang untuk kegunaan 72 jam.</li>
+  <li>🥫 <strong>Makanan Kering & Tin:</strong> Biskut, sardin, roti dan makanan tahan lama dengan pembuka tin mudah.</li>
+  <li>🔦 <strong>Lampu Suluh & Bateri Ganti:</strong> Serta lampu kecemasan atau lilin kalis angin.</li>
+  <li>🩹 <strong>Kit Pertolongan Cemas:</strong> Ubat luka, paracetamol, pembalut dan ubat kronik harian keluarga.</li>
+  <li>📢 <strong>Wisel Kecemasan:</strong> Sangat penting untuk memberi isyarat bunyi kepada penyelamat jika terputus hubungan.</li>
+  <li>🔋 <strong>Powerbank & Kabel Cas:</strong> Dicas penuh dalam beg plastik kedap udara (ziplock).</li>
+  <li>📄 <strong>Salinan Dokumen Penting:</strong> Salinan MyKad, polisi insurans dan wang tunai secukupnya.</li>
 </ul>`
     },
     {
-      keywords: ["nombor", "kecemasan", "talian", "hubungi", "call", "hotline", "emergency", "telefon", "nadma", "bomba", "polis", "apm"],
-      answer: `<strong>Talian Penting Semasa Kecemasan Bencana:</strong>
+      terms: ["nombor", "telefon", "call", "hotline", "talian", "kecemasan", "contact", "emergency", "999", "bomba", "polis", "apm", "nadma"],
+      answer: `<strong>Senarai Talian Kecemasan & Agensi Penyelamat Malaysia:</strong>
 <ul>
-  <li>🚨 <strong>Talian Kecemasan Malaysia:</strong> <a href="tel:999" style="color:#1769aa;font-weight:700;">999</a> (Polis, Bomba & Penyelamat, APM, Hospital)</li>
-  <li>🏛️ <strong>NADMA Pusat Kawalan Bencana Negara (NDCC):</strong> 03-8064 2400</li>
-  <li>🚒 <strong>Bilik Gerakan Bomba & Penyelamat:</strong> 03-8892 7600</li>
-  <li>🛡️ <strong>Angkatan Pertahanan Awam (APM):</strong> 03-8920 6000</li>
-  <li>📦 <strong>Jabatan Kebajikan Masyarakat (JKM - Pengurusan PPS):</strong> 108 atau 03-8323 1000</li>
-  <li>🌐 <strong>Maklumat Paras Air & Hujan JPS:</strong> <a href="https://publicinfobanjir.water.gov.my" target="_blank" rel="noopener">publicinfobanjir.water.gov.my</a></li>
+  <li>🚨 <strong>Talian Kecemasan Negara (MERS 999):</strong> <a href="tel:999"><strong>999</strong></a> <em>(Polis, Bomba, APM, Hospital)</em></li>
+  <li>🏛️ <strong>Pusat Kawalan Bencana Negara (NDCC NADMA):</strong> 03-8064 2400</li>
+  <li>🚒 <strong>Jabatan Bomba dan Penyelamat Malaysia (JBPM):</strong> 03-8892 7600</li>
+  <li>🛡️ <strong>Angkatan Pertahanan Awam Malaysia (APM):</strong> 03-8920 6000</li>
+  <li>📦 <strong>Jabatan Kebajikan Masyarakat (JKM - Info PPS):</strong> 03-8323 1000 atau Talian Kasih 15999</li>
+  <li>🌊 <strong>Laporan Paras Air JPS:</strong> <a href="https://publicinfobanjir.water.gov.my" target="_blank" rel="noopener">publicinfobanjir.water.gov.my</a></li>
 </ul>`
     },
     {
-      keywords: ["tanda", "amaran", "warning", "paras air", "siren", "hujan lebat", "sign"],
-      answer: `<strong>Tanda-Tanda Awal Kemungkinan Berlaku Banjir:</strong>
+      terms: ["tanda", "siren", "paras", "hujan", "amaran", "sign", "warning", "metmalaysia"],
+      answer: `<strong>Tanda-Tanda Awal Potensi Kejadian Banjir:</strong>
 <ul>
-  <li>🌧️ <strong>Hujan Lebat Berterusan:</strong> Hujan tanpa henti selama lebih daripada 2 hingga 3 jam di kawasan rendah.</li>
-  <li>🌊 <strong>Kenaikan Mendadak Paras Air:</strong> Air longkang, parit utama atau sungai melimpah naik ke tebing.</li>
-  <li>🔊 <strong>Bunyi Siren Amaran Banjir JPS:</strong> Siren berbunyi secara berkala menandakan paras air telah mencecah tahap bahaya.</li>
-  <li>⚠️ <strong>Warna Air Sungai Berubah:</strong> Air bertukar menjadi sangat keruh atau berlumpur pekat dengan arus deras luar biasa.</li>
-  <li>📱 <strong>Amaran Amaran Cuaca MetMalaysia:</strong> Kategori Waspada (Kuning), Buruk (Jingga) atau Bahaya (Merah).</li>
+  <li>🌧️ <strong>Hujan Lebat Berterusan:</strong> Curahan hujan lebat tanpa henti selama lebih daripada 2 jam di kawasan rendah.</li>
+  <li>🌊 <strong>Kenaikan Cepat Paras Air:</strong> Longkang utama mula melimpah dan air parit berubah warna menjadi keruh berlumpur pekat.</li>
+  <li>🔊 <strong>Bunyi Siren Amaran Banjir JPS:</strong> Siren amaran berbunyi menandakan paras air sungai melepasi aras bahaya (Danger Level).</li>
+  <li>📱 <strong>Amaran Cuaca MetMalaysia:</strong> Notifikasi amaran Kategori Buruk (Jingga) atau Bahaya (Merah).</li>
 </ul>`
     },
     {
-      keywords: ["pps", "pusat pemindahan", "evakuasi", "evacuation", "tempat perlindungan", "jkm"],
-      answer: `<strong>Panduan Berpindah ke Pusat Pemindahan Sementara (PPS):</strong>
+      terms: ["pps", "pusat pemindahan", "evakuasi", "evacuation", "tempat lindung"],
+      answer: `<strong>Panduan Menuju ke Pusat Pemindahan Sementara (PPS):</strong>
 <ul>
-  <li>Pusat Pemindahan Sementara (PPS) biasanya dibuka di dewan orang ramai, sekolah atau balai raya yang diwartakan oleh JKM & Jawatankuasa Bencana Daerah.</li>
-  <li>Bawa bersama beg kecemasan dan pastikan setiap ahli keluarga didaftarkan sebaik tiba di kaunter pendaftaran PPS.</li>
-  <li>Ikuti maklumat semasa lokasi PPS yang dibuka melalui aplikasi <em>InfoBencana JKM</em> di Google Play Store / Apple App Store.</li>
+  <li>PPS dikendalikan oleh JKM dan biasanya dibuka di sekolah, dewan orang ramai atau kompleks sukan yang diwartakan.</li>
+  <li>Bawa bersama beg kecemasan dan daftarkan diri serta setiap ahli keluarga di kaunter pendaftaran PPS.</li>
+  <li>Semak status pembukaan PPS terkini menerusi aplikasi rasmi <em>InfoBencana JKM</em> di telefon bimbit anda.</li>
 </ul>`
     },
     {
-      keywords: ["hai", "hello", "hi", "salam", "assalamualaikum", "morning", "pagi", "petang", "selamat"],
-      answer: `Hai! 👋 Saya pembantu maya <strong>FloodAware</strong> anda. Saya boleh membantu anda memahami persediaan awal banjir, langkah keselamatan semasa air naik, talian kecemasan 999, serta panduan selepas banjir.<br><br>Ada apa-apa soalan mengenai keselamatan banjir yang boleh saya bantu?`
+      terms: ["hai", "hello", "hi", "salam", "assalamualaikum", "selamat", "morning"],
+      answer: `Hai! 👋 Saya pembantu keselamatan <strong>FloodAware</strong> anda. Saya boleh membantu anda dengan maklumat persediaan menghadapi banjir, SOP keselamatan, nombor talian bantuan 999, serta panduan selepas air surut.<br><br>Ada apa-apa soalan yang ingin anda ketahui?`
     },
     {
-      keywords: ["terima kasih", "thanks", "thank you", "tq", "ok", "okay"],
-      answer: `Sama-sama! 😊 Sentiasa utamakan keselamatan diri dan keluarga. Jangan teragak-agak bertanya lagi jika perlukan maklumat lanjut berkaitan keselamatan banjir.`
+      terms: ["terima kasih", "thanks", "thank you", "tq", "ok", "terima kaseh"],
+      answer: `Sama-sama! 😊 Sentiasa utamakan keselamatan diri dan keluarga. Sila tanya lagi pada bila-bila masa sekiranya perlukan bantuan lanjut.`
     }
   ];
 
   /**
-   * Format teks menjadi HTML mesra bacaan
+   * Format teks respons menjadi HTML yang kemas
    */
   function formatResponse(text) {
     if (!text) return "";
@@ -130,11 +128,17 @@
       .replace(/\n/g, "<br>");
   }
 
+  /**
+   * Dapatkan masa semasa (cth: "09:45 AM")
+   */
   function getCurrentTime() {
     const now = new Date();
     return now.toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
   }
 
+  /**
+   * Tambah mesej ke skrin sembang
+   */
   function addMessage(text, sender, time = null) {
     if (!messages) return;
 
@@ -156,8 +160,8 @@
     label.className = "sender";
     const timeDisplay = time || getCurrentTime();
     label.innerHTML = sender === "user"
-      ? `ANDA <time>${timeDisplay}</time>`
-      : `FLOODAWARE <time>${timeDisplay}</time>`;
+      ? `ANDA · <time>${timeDisplay}</time>`
+      : `FLOODAWARE · <time>${timeDisplay}</time>`;
 
     const bubble = document.createElement("div");
     bubble.className = `bubble ${sender === "user" ? "user-bubble" : "bot-bubble"}`;
@@ -176,6 +180,9 @@
     scrollToBottom();
   }
 
+  /**
+   * Skrol lancar ke bawah
+   */
   function scrollToBottom() {
     if (!messages) return;
     messages.scrollTo({
@@ -184,6 +191,9 @@
     });
   }
 
+  /**
+   * Paparkan animasi menaip bot
+   */
   function showTypingIndicator() {
     removeTypingIndicator();
 
@@ -193,8 +203,8 @@
     row.innerHTML = `
       <div class="mini-avatar" aria-hidden="true">⌁</div>
       <div class="message-content">
-        <span class="sender">FLOODAWARE <time>MENAIP...</time></span>
-        <div class="bubble bot-bubble typing" aria-label="FloodAware sedang berfikir...">
+        <span class="sender">FLOODAWARE · MENAIP...</span>
+        <div class="bubble bot-bubble typing" aria-label="FloodAware sedang mencari jawapan...">
           <span></span><span></span><span></span>
         </div>
       </div>
@@ -203,6 +213,9 @@
     scrollToBottom();
   }
 
+  /**
+   * Padamkan animasi menaip
+   */
   function removeTypingIndicator() {
     const existing = document.getElementById("typingIndicator");
     if (existing) {
@@ -210,28 +223,34 @@
     }
   }
 
-  function findLocalAnswer(question) {
+  /**
+   * Cari padanan jawapan terbaik dalam pangkalan pengetahuan
+   */
+  function matchLocalKnowledge(question) {
     const q = question.toLowerCase();
     
-    for (const item of localKnowledgeBase) {
-      const match = item.keywords.some((kw) => q.includes(kw.toLowerCase()));
-      if (match) {
+    for (const item of floodKnowledge) {
+      const isMatched = item.terms.some((term) => q.includes(term.toLowerCase()));
+      if (isMatched) {
         return item.answer;
       }
     }
 
-    return `Maaf, saya belum mempunyai maklumat terperinci mengenai soalan tersebut.<br><br>
-Anda boleh bertanya tentang:
+    return `Maaf, saya belum mempunyai maklumat spesifik tentang persoalan tersebut.<br><br>
+Sila cuba pilih topik berikut:
 <ul>
-  <li><strong>Persediaan sebelum banjir</strong> (Emergency kit, dokumen penting)</li>
-  <li><strong>Keselamatan semasa banjir</strong> (Tempat selamat, risiko elektrik)</li>
-  <li><strong>Langkah selepas banjir</strong> (Pembersihan, penyakit bawaan air)</li>
-  <li><strong>Talian kecemasan & amaran awal</strong> (999, siren JPS, PPS)</li>
+  <li><strong>Persediaan sebelum banjir</strong> (Beg kecemasan & dokumen)</li>
+  <li><strong>Keselamatan semasa banjir</strong> (Tindakan segera & bahaya arus)</li>
+  <li><strong>Langkah selepas banjir</strong> (Pembersihan & pemulihan elektrik)</li>
+  <li><strong>Talian kecemasan 999</strong> atau <strong>info lokasi PPS</strong></li>
 </ul>
-Untuk sebarang kecemasan genting yang mengancam nyawa, sila segera dail talian kecemasan <strong>999</strong>.`;
+Untuk kes kecemasan ancaman nyawa, sila hubungi talian <strong>999</strong> serta-merta.`;
   }
 
-  async function fetchBotResponse(question) {
+  /**
+   * Dapatkan respons bot (Backend API atau Fallback Tempatan)
+   */
+  async function getBotResponse(question) {
     try {
       const response = await fetch(API_ENDPOINT, {
         method: "POST",
@@ -245,24 +264,28 @@ Untuk sebarang kecemasan genting yang mengancam nyawa, sila segera dail talian k
       }
     } catch (e) {
       try {
-        const fallbackResp = await fetch(FALLBACK_ENDPOINT, {
+        const altResponse = await fetch(FALLBACK_ENDPOINT, {
           method: "POST",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({ message: question })
         });
-        if (fallbackResp.ok) {
-          const fbData = await fallbackResp.json();
-          return fbData.response || fbData.reply || fbData.answer || fbData.message;
+        if (altResponse.ok) {
+          const altData = await altResponse.json();
+          return altData.response || altData.reply || altData.answer || altData.message;
         }
       } catch (err) {
-        // Backend offline / not connected - teruskan ke local knowledge base
+        // Abaikan ralat; teruskan ke fallback pintar tempatan
       }
     }
 
-    await new Promise((resolve) => setTimeout(resolve, TYPING_DELAY_MS));
-    return findLocalAnswer(question);
+    // Simulasi masa respons yang natural
+    await new Promise((resolve) => setTimeout(resolve, SIMULATED_DELAY_MS));
+    return matchLocalKnowledge(question);
   }
 
+  /**
+   * Urus penghantaran mesej
+   */
   async function handleSendMessage(rawText) {
     const question = (rawText || "").trim();
     if (!question) {
@@ -270,6 +293,7 @@ Untuk sebarang kecemasan genting yang mengancam nyawa, sila segera dail talian k
       return;
     }
 
+    // Buang starter prompt chips selepas sembang bermula
     const currentStarterPrompts = document.getElementById("starterPrompts");
     if (currentStarterPrompts) {
       currentStarterPrompts.remove();
@@ -283,18 +307,17 @@ Untuk sebarang kecemasan genting yang mengancam nyawa, sila segera dail talian k
     }
 
     if (sendButton) sendButton.disabled = true;
-
     showTypingIndicator();
 
     try {
-      const botReply = await fetchBotResponse(question);
+      const botAnswer = await getBotResponse(question);
       removeTypingIndicator();
-      addMessage(botReply, "bot");
+      addMessage(botAnswer, "bot");
     } catch (error) {
-      console.error("Ralat mendapatkan respons:", error);
+      console.error("Ralat sembang:", error);
       removeTypingIndicator();
       addMessage(
-        "Maaf, berlaku ralat teknikal. Sila cuba sekali lagi atau pilih topik yang dicadangkan.",
+        "Maaf, sistem mengalami sedikit gangguan teknikal. Sila cuba klik topik yang dicadangkan.",
         "bot"
       );
     } finally {
@@ -303,6 +326,9 @@ Untuk sebarang kecemasan genting yang mengancam nyawa, sila segera dail talian k
     }
   }
 
+  /**
+   * Mulakan semula perbualan
+   */
   function resetConversation() {
     if (!messages) return;
 
@@ -310,18 +336,26 @@ Untuk sebarang kecemasan genting yang mengancam nyawa, sila segera dail talian k
       <div class="message-row bot-row">
         <div class="mini-avatar" aria-hidden="true">⌁</div>
         <div class="message-content">
-          <span class="sender">FLOODAWARE <time>BARU SAHAJA</time></span>
+          <span class="sender">FLOODAWARE · BARU SAHAJA</span>
           <div class="bubble bot-bubble">
-            Hello semula! 👋 Saya pembantu maya FloodAware anda. Ada apa-apa soalan mengenai persediaan banjir, langkah keselamatan, atau pemulihan yang ingin anda ketahui?
+            Hello semula! 👋 Saya pembantu keselamatan <strong>FloodAware</strong> anda. Sedia menjawab sebarang kemusykilan tentang keselamatan banjir, SOP dan panduan pemindahan.
           </div>
         </div>
       </div>
       <div class="starter-prompts" id="starterPrompts">
         <span>Cadangan soalan pantas:</span>
-        <button type="button" data-prompt="Apakah persediaan yang perlu dibuat sebelum banjir berlaku?">Persediaan sebelum banjir</button>
-        <button type="button" data-prompt="Bagaimanakah langkah keselamatan semasa banjir sedang berlaku?">Keselamatan semasa banjir</button>
-        <button type="button" data-prompt="Apakah yang perlu saya lakukan selepas air banjir surut?">Langkah selepas banjir</button>
-        <button type="button" data-prompt="Apakah barangan penting dalam beg kecemasan banjir?">Senarai beg kecemasan</button>
+        <button type="button" data-prompt="Apakah persediaan yang perlu dibuat sebelum banjir berlaku?">
+          <span>📦 Persediaan sebelum banjir</span>
+        </button>
+        <button type="button" data-prompt="Bagaimanakah langkah keselamatan semasa banjir sedang berlaku?">
+          <span>🌊 Keselamatan semasa banjir</span>
+        </button>
+        <button type="button" data-prompt="Apakah barangan penting dalam beg kecemasan banjir?">
+          <span>🎒 Senarai beg kecemasan</span>
+        </button>
+        <button type="button" data-prompt="Apakah yang perlu saya lakukan selepas air banjir surut?">
+          <span>🏠 Langkah selepas banjir</span>
+        </button>
       </div>
     `;
 
@@ -333,6 +367,9 @@ Untuk sebarang kecemasan genting yang mengancam nyawa, sila segera dail talian k
     scrollToBottom();
   }
 
+  /**
+   * Pasang pemicu butang prompt
+   */
   function bindPromptButtons() {
     const promptButtons = document.querySelectorAll("[data-prompt]");
     promptButtons.forEach((btn) => {
@@ -341,21 +378,20 @@ Untuk sebarang kecemasan genting yang mengancam nyawa, sila segera dail talian k
         const promptText = btn.getAttribute("data-prompt");
         if (promptText) {
           handleSendMessage(promptText);
-          const chatSection = document.getElementById("chat");
-          if (chatSection) {
-            chatSection.scrollIntoView({ behavior: "smooth", block: "start" });
+          const chatTarget = document.getElementById("chat");
+          if (chatTarget) {
+            chatTarget.scrollIntoView({ behavior: "smooth", block: "start" });
           }
         }
       };
     });
   }
 
+  // Event Listeners
   if (form) {
     form.addEventListener("submit", (e) => {
       e.preventDefault();
-      if (input) {
-        handleSendMessage(input.value);
-      }
+      if (input) handleSendMessage(input.value);
     });
   }
 
