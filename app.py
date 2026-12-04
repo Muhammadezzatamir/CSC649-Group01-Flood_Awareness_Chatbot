@@ -1,6 +1,7 @@
 from flask import Flask, jsonify, render_template, request
 
-from src.chatbot import get_answer
+from src.ai_chatbot import ask_ai
+from src.chatbot import FALLBACK, get_answer
 
 app = Flask(
     __name__,
@@ -20,7 +21,20 @@ def chat():
     message = (data.get("message") or "").strip()
     if not message:
         return jsonify({"response": "Sila taip soalan anda."}), 400
-    return jsonify({"response": get_answer(message)})
+    message = message[:500]
+
+    # 1) Try the curated FAQ first (fast, verified answers)
+    answer = get_answer(message)
+    source = "faq"
+
+    # 2) No FAQ match -> ask the AI model
+    if answer == FALLBACK:
+        history = data.get("history") if isinstance(data.get("history"), list) else None
+        ai_answer = ask_ai(message, history)
+        if ai_answer:
+            answer, source = ai_answer, "ai"
+
+    return jsonify({"response": answer, "source": source})
 
 
 if __name__ == "__main__":

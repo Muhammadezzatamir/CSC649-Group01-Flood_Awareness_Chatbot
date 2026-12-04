@@ -17,6 +17,15 @@
 
   // Konfigurasi API
   const API_ENDPOINT = "/api/chat";
+
+  // Sejarah perbualan (untuk konteks AI)
+  let chatHistory = [];
+
+  function stripHtml(html) {
+    const tmp = document.createElement("div");
+    tmp.innerHTML = html || "";
+    return (tmp.textContent || "").trim();
+  }
   const FALLBACK_ENDPOINT = "/chat";
   const SIMULATED_DELAY_MS = 550;
 
@@ -255,7 +264,8 @@ Untuk kes kecemasan ancaman nyawa, sila hubungi talian <strong>999</strong> sert
       const response = await fetch(API_ENDPOINT, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ message: question })
+        // Hantar sejarah ringkas supaya AI faham soalan susulan
+        body: JSON.stringify({ message: question, history: chatHistory.slice(-6) })
       });
 
       if (response.ok) {
@@ -313,6 +323,9 @@ Untuk kes kecemasan ancaman nyawa, sila hubungi talian <strong>999</strong> sert
       const botAnswer = await getBotResponse(question);
       removeTypingIndicator();
       addMessage(botAnswer, "bot");
+      chatHistory.push({ role: "user", text: question });
+      chatHistory.push({ role: "bot", text: stripHtml(botAnswer) });
+      if (chatHistory.length > 12) chatHistory = chatHistory.slice(-12);
     } catch (error) {
       console.error("Ralat sembang:", error);
       removeTypingIndicator();
@@ -331,6 +344,7 @@ Untuk kes kecemasan ancaman nyawa, sila hubungi talian <strong>999</strong> sert
    */
   function resetConversation() {
     if (!messages) return;
+    chatHistory = [];
 
     messages.innerHTML = `
       <div class="message-row bot-row">
