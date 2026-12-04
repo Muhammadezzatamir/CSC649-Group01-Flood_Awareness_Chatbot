@@ -1,114 +1,381 @@
 <!DOCTYPE html>
-<html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="theme-color" content="#0b3b66">
-        <meta name="description" content="Flood Awareness Chatbot - guidance on flood preparedness, safety and recovery.">
-        <title>Flood Awareness Chatbot</title>
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
-        <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
-    </head>
-    <body>
-        <div class="app-shell">
-            <header class="topbar">
-            <a class="brand" href="#" aria-label="FloodAware home">
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0f2e4a">
+    <meta name="description" content="FloodAware - Pembantu Pintar Kesedaran dan Panduan Keselamatan Banjir Malaysia.">
+    <title>FloodAware · Pembantu Pintar Keselamatan Banjir</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/chatbot.css') }}">
+</head>
+<body>
+    <div class="app-shell">
+        <!-- TOPBAR NAVIGATION -->
+        <header class="topbar">
+            <a class="brand" href="#home" aria-label="FloodAware Home">
                 <span class="brand-mark" aria-hidden="true">
-                <svg viewBox="0 0 40 40"><path d="M20 4C15 12 8 19 8 25a12 12 0 0 0 24 0C32 19 25 12 20 4Z" fill="none" stroke="currentColor" stroke-width="2.8"/><path d="M12 25c4-3 8 3 12 0s5-1 6 0" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path>
+                        <path d="M7 16c2.5-1.5 5 1.5 7.5 0 1.2-.7 2-1 2.5-.5"></path>
+                    </svg>
                 </span>
-                <span class="brand-name">Flood<span>Aware</span><small>KNOW. PREPARE. STAY SAFE.</small></span>
+                <span class="brand-name">
+                    Flood<span>Aware</span>
+                    <small>PANDUAN & KESELAMATAN BANJIR</small>
+                </span>
             </a>
-            <nav class="desktop-nav" aria-label="Main navigation">
-                <a class="active" href="#home">Home</a>
-                <a href="#chat">Ask chatbot</a>
-                <a href="#safety">Safety guide</a>
-            </nav>
-            <a class="emergency-link" href="tel:999"><span class="pulse-dot"></span> Emergency <strong>999</strong></a>
-            </header>
 
-            <main id="home">
+            <nav class="desktop-nav" aria-label="Navigasi Utama">
+                <a class="nav-link active" href="#home">Utama</a>
+                <a class="nav-link" href="#chat">Tanya Chatbot</a>
+                <a class="nav-link" href="#safety">Panduan SOP</a>
+            </nav>
+
+            <div class="topbar-actions">
+                <a class="emergency-link" href="tel:999" title="Panggil Talian Kecemasan 999">
+                    <span class="pulse-beacon"></span>
+                    <span class="emergency-text">Kecemasan <strong>999</strong></span>
+                </a>
+            </div>
+        </header>
+
+        <main id="home">
+            <!-- HERO SECTION -->
             <section class="hero">
                 <div class="hero-copy">
-                <div class="eyebrow"><span class="eyebrow-icon">✦</span> YOUR FLOOD SAFETY COMPANION</div>
-                <h1>Be prepared.<br><span>Stay safe.</span></h1>
-                <p class="hero-description">Get clear, practical guidance before, during and after a flood. Ask a question and take your next step with confidence.</p>
-                <a class="primary-cta" href="#chat">Chat with FloodAware <span aria-hidden="true">→</span></a>
-                <div class="trust-note"><span class="check-icon">✓</span> Simple guidance for safer decisions</div>
-                </div>
-                <div class="hero-visual" aria-label="Illustration of a house protected above a flood water level">
-                <div class="sun"></div>
-                <div class="cloud cloud-one"></div><div class="cloud cloud-two"></div>
-                <div class="hill hill-back"></div><div class="hill hill-front"></div>
-                <div class="house">
-                    <div class="roof"></div><div class="house-body"><div class="window"></div><div class="door"></div></div>
-                </div>
-                <div class="water-line water-one"></div><div class="water-line water-two"></div>
-                <div class="visual-caption"><span class="caption-icon">⌁</span><span><strong>Preparedness saves lives</strong><small>Know what to do at every stage.</small></span></div>
-                <span class="float-badge badge-top">Be informed <b>↗</b></span>
-                <span class="float-badge badge-bottom">Stay alert <b>✓</b></span>
-                </div>
-            </section>
-
-            <section class="chat-section" id="chat">
-                <div class="section-heading">
-                <div><div class="eyebrow">LET'S TALK FLOOD SAFETY</div><h2>How can I help you today?</h2></div>
-                <span class="online-status"><i></i> Assistant online</span>
-                </div>
-                <div class="chat-card">
-                <aside class="chat-sidebar">
-                    <div class="assistant-profile">
-                    <div class="assistant-avatar"><span>⌁</span><i></i></div>
-                    <div><strong>FloodAware Assistant</strong><small>Flood information guide</small></div>
+                    <div class="hero-badge">
+                        <span class="badge-icon">
+                            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        </span>
+                        <span>PUSAT INFORMASI KESELAMATAN BANJIR MALAYSIA</span>
                     </div>
-                    <div class="sidebar-divider"></div>
-                    <p class="sidebar-label">SUGGESTED TOPICS</p>
-                    <button class="topic-button" data-prompt="What should I prepare before a flood?"><span class="topic-icon blue">▣</span><span>Before a flood</span><b>›</b></button>
-                    <button class="topic-button" data-prompt="What should I do during a flood?"><span class="topic-icon aqua">⌁</span><span>During a flood</span><b>›</b></button>
-                    <button class="topic-button" data-prompt="What should I do after a flood?"><span class="topic-icon orange">✚</span><span>After a flood</span><b>›</b></button>
-                    <button class="topic-button" data-prompt="What should I include in an emergency kit?"><span class="topic-icon purple">▤</span><span>Emergency kit</span><b>›</b></button>
-                    <div class="sidebar-help"><span>ⓘ</span><p><strong>Need urgent help?</strong><br>Call 999 for emergencies. Follow instructions from local authorities.</p></div>
-                </aside>
 
-                <div class="chat-main">
-                    <div class="chat-topline"><div><span class="live-indicator"></span><strong>New conversation</strong></div><button id="clearChat" class="clear-button" type="button" title="Start a new conversation">↻ <span>New chat</span></button></div>
-                    <div class="messages" id="messages" aria-live="polite" aria-label="Chat messages">
-                    <div class="message-row bot-row">
-                        <div class="mini-avatar">⌁</div>
-                        <div class="message-content"><span class="sender">FLOODAWARE <time>JUST NOW</time></span>
-                        <div class="bubble bot-bubble">Hello! 👋 I'm your FloodAware assistant. I can help you learn about flood preparedness, safety steps and recovery. What would you like to know?</div>
+                    <h1>Ketahui Tindakan Pantas.<br><span class="gradient-text">Selamatkan Nyawa.</span></h1>
+                    <p class="hero-description">
+                        Dapatkan panduan keselamatan sebelum, semasa, dan selepas banjir secara interaktif. Bersedia lebih awal untuk melindungi diri, keluarga, dan komuniti anda.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a class="primary-cta" href="#chat">
+                            <span>Mula Sembang Bersama Pembantu Pintar</span>
+                            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                        </a>
+                        <a class="secondary-cta" href="#safety">
+                            <span>Lihat Langkah SOP</span>
+                        </a>
+                    </div>
+
+                    <div class="trust-grid">
+                        <div class="trust-item">
+                            <span class="trust-icon">✓</span>
+                            <span>Panduan Rasmi SOP Bencana</span>
+                        </div>
+                        <div class="trust-item">
+                            <span class="trust-icon">✓</span>
+                            <span>Maklumat Talian Kecemasan Pantas</span>
+                        </div>
+                        <div class="trust-item">
+                            <span class="trust-icon">✓</span>
+                            <span>Bantuan Respons AI 24/7</span>
                         </div>
                     </div>
-                    <div class="starter-prompts" id="starterPrompts">
-                        <span>Try asking</span>
-                        <button data-prompt="What should I prepare before a flood?">Prepare for a flood</button>
-                        <button data-prompt="How can I stay safe during a flood?">Stay safe during a flood</button>
-                        <button data-prompt="What should I do after flood water recedes?">After a flood</button>
-                    </div>
-                    </div>
-                    <form class="chat-input-area" id="chatForm">
-                    <label class="sr-only" for="messageInput">Type your flood safety question</label>
-                    <input id="messageInput" type="text" placeholder="Type your question about flood safety..." autocomplete="off" maxlength="500">
-                    <button class="send-button" type="submit" aria-label="Send message"><span>Send</span><b>↑</b></button>
-                    <div class="input-hint"><span>↵</span> Press Enter to send <span class="hint-right">Flood safety information assistant</span></div>
-                    </form>
                 </div>
+
+                <!-- HERO DASHBOARD PREVIEW CARD -->
+                <div class="hero-visual-card">
+                    <div class="preview-header">
+                        <div class="preview-status-pill">
+                            <span class="live-dot"></span>
+                            <span>Sistem Pantauan & AI Siaga</span>
+                        </div>
+                        <span class="preview-version">v1.2 · Live</span>
+                    </div>
+
+                    <div class="preview-main-info">
+                        <div class="preview-alert-box">
+                            <div class="alert-icon">
+                                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+                            </div>
+                            <div>
+                                <strong>Musim Tengkujuh & Hujan Lebat</strong>
+                                <p>Pastikan beg kecemasan sedia ada dan sentiasa peka dengan siren amaran JPS.</p>
+                            </div>
+                        </div>
+
+                        <div class="quick-stats-row">
+                            <div class="stat-box">
+                                <span class="stat-number">999</span>
+                                <span class="stat-title">Talian Kecemasan</span>
+                            </div>
+                            <div class="stat-box">
+                                <span class="stat-number">72 Jam</span>
+                                <span class="stat-title">Bekalan Beg Minima</span>
+                            </div>
+                            <div class="stat-box">
+                                <span class="stat-number">100%</span>
+                                <span class="stat-title">Panduan Percuma</span>
+                            </div>
+                        </div>
+
+                        <div class="preview-chat-snippet">
+                            <div class="snippet-avatar">⌁</div>
+                            <div class="snippet-bubble">
+                                <em>"Tanya saya sebarang soalan tentang persediaan, lokasi PPS atau tindakan ketika air naik."</em>
+                            </div>
+                        </div>
+                    </div>
                 </div>
-                <p class="demo-note">Prototype interface · Responses are sample content until the chatbot backend is connected.</p>
             </section>
 
+            <!-- CHATBOT MAIN SECTION -->
+            <section class="chat-section" id="chat">
+                <div class="section-heading">
+                    <div>
+                        <div class="eyebrow">
+                            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+                            RUANG BANTUAN INTERAKTIF
+                        </div>
+                        <h2>Ada soalan tentang banjir? Tanya di sini.</h2>
+                    </div>
+                    <div class="online-status">
+                        <i></i>
+                        <span>Pembantu Maya Aktif</span>
+                    </div>
+                </div>
+
+                <div class="chat-card">
+                    <!-- SIDEBAR -->
+                    <aside class="chat-sidebar">
+                        <div class="assistant-profile">
+                            <div class="assistant-avatar">
+                                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a8 8 0 0 0-8 8c0 5 8 12 8 12s8-7 8-12a8 8 0 0 0-8-8z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                                <i></i>
+                            </div>
+                            <div class="profile-details">
+                                <strong>FloodAware Bot</strong>
+                                <small>Penasihat Bencana Banjir</small>
+                            </div>
+                        </div>
+
+                        <div class="sidebar-divider"></div>
+
+                        <p class="sidebar-label">PILIHAN TOPIK POPULAR</p>
+
+                        <div class="topic-buttons-list">
+                            <button class="topic-button" data-prompt="Apakah persediaan yang perlu dibuat sebelum banjir berlaku?">
+                                <span class="topic-icon blue">
+                                    <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                                </span>
+                                <span class="topic-text">Sebelum Banjir</span>
+                                <b>›</b>
+                            </button>
+
+                            <button class="topic-button" data-prompt="Bagaimanakah langkah keselamatan semasa banjir sedang berlaku?">
+                                <span class="topic-icon aqua">
+                                    <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path></svg>
+                                </span>
+                                <span class="topic-text">Semasa Banjir</span>
+                                <b>›</b>
+                            </button>
+
+                            <button class="topic-button" data-prompt="Apakah yang perlu saya lakukan selepas air banjir surut?">
+                                <span class="topic-icon orange">
+                                    <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                                </span>
+                                <span class="topic-text">Selepas Banjir</span>
+                                <b>›</b>
+                            </button>
+
+                            <button class="topic-button" data-prompt="Apakah barangan penting yang wajib ada dalam beg kecemasan (grab bag)?">
+                                <span class="topic-icon purple">
+                                    <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+                                </span>
+                                <span class="topic-text">Beg Kecemasan</span>
+                                <b>›</b>
+                            </button>
+
+                            <button class="topic-button" data-prompt="Berapakah nombor telefon kecemasan penting semasa banjir?">
+                                <span class="topic-icon red">
+                                    <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                                </span>
+                                <span class="topic-text">Talian Penting</span>
+                                <b>›</b>
+                            </button>
+                        </div>
+
+                        <div class="sidebar-help">
+                            <span class="help-icon">
+                                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+                            </span>
+                            <p>
+                                <strong>Bantuan Kecemasan Segera:</strong><br>
+                                Dail talian <strong>999</strong> jika terperangkap dalam bahaya. Patuhi arahan pihak berkuasa tempatan.
+                            </p>
+                        </div>
+                    </aside>
+
+                    <!-- CHAT MAIN -->
+                    <div class="chat-main">
+                        <div class="chat-topline">
+                            <div class="session-info">
+                                <span class="live-indicator"></span>
+                                <strong>Sesi Perbualan Aktif</strong>
+                                <span class="badge-tag">Respons Pantas</span>
+                            </div>
+                            <button id="clearChat" class="clear-button" type="button" title="Set semula perbualan">
+                                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M23 4v6h-6"></path><path d="M1 20v-6h6"></path><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path></svg>
+                                <span>Perbualan Baharu</span>
+                            </button>
+                        </div>
+
+                        <!-- MESSAGES CONTAINER -->
+                        <div class="messages" id="messages" aria-live="polite" aria-label="Mesej sembang">
+                            <div class="message-row bot-row">
+                                <div class="mini-avatar">⌁</div>
+                                <div class="message-content">
+                                    <span class="sender">FLOODAWARE · BARU SAHAJA</span>
+                                    <div class="bubble bot-bubble">
+                                        Hello! 👋 Saya pembantu maya <strong>FloodAware</strong> anda. Saya bersedia memberi bimbingan mengenai persediaan awal banjir, langkah keselamatan semasa air naik, talian kecemasan, serta proses pemulihan.<br><br>
+                                        Ada apa-apa soalan yang ingin anda tanyakan hari ini?
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="starter-prompts" id="starterPrompts">
+                                <span>Cadangan soalan pantas:</span>
+                                <button type="button" data-prompt="Apakah persediaan yang perlu dibuat sebelum banjir berlaku?">
+                                    <span>📦 Persediaan sebelum banjir</span>
+                                </button>
+                                <button type="button" data-prompt="Bagaimanakah langkah keselamatan semasa banjir sedang berlaku?">
+                                    <span>🌊 Keselamatan semasa banjir</span>
+                                </button>
+                                <button type="button" data-prompt="Apakah barangan penting dalam beg kecemasan banjir?">
+                                    <span>🎒 Senarai beg kecemasan</span>
+                                </button>
+                                <button type="button" data-prompt="Apakah yang perlu saya lakukan selepas air banjir surut?">
+                                    <span>🏠 Langkah selepas banjir</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- INPUT FORM -->
+                        <form class="chat-input-area" id="chatForm">
+                            <label class="sr-only" for="messageInput">Taipkan soalan anda di sini</label>
+                            <div class="input-wrapper">
+                                <input id="messageInput" type="text" placeholder="Tanya apa-apa soalan mengenai keselamatan banjir..." autocomplete="off" maxlength="500">
+                            </div>
+                            <button class="send-button" type="submit" aria-label="Hantar mesej">
+                                <span>Hantar</span>
+                                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                                </svg>
+                            </button>
+                            <div class="input-hint">
+                                <span class="key-badge">↵ Enter</span>
+                                <span>Tekan Enter untuk hantar</span>
+                                <span class="hint-right">🔒 Maklumat panduan keselamatan awam</span>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+                <p class="demo-note">
+                    Antaramuka Prototaip Pintar · Membekalkan panduan keselamatan mengikut piawaian SOP agensi bencana Malaysia.
+                </p>
+            </section>
+
+            <!-- SAFETY GUIDE SECTION -->
             <section class="safety-section" id="safety">
-                <div class="section-heading safety-heading"><div><div class="eyebrow">BE READY AT EVERY STAGE</div><h2>Flood safety, step by step.</h2></div><p>Remember these key actions to help protect yourself and your family.</p></div>
+                <div class="section-heading safety-heading">
+                    <div>
+                        <div class="eyebrow">
+                            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                            PANDUAN KESELAMATAN 3 FASA
+                        </div>
+                        <h2>Langkah Keselamatan Mengikut Fasa</h2>
+                    </div>
+                    <p class="section-subtext">Amalkan langkah keselamatan ini untuk mengurangkan risiko kemalangan serta kerugian harta benda.</p>
+                </div>
+
                 <div class="safety-grid">
-                <article class="safety-card"><div class="safety-number">01</div><div class="safety-icon prepare">▣</div><h3>Before a flood</h3><p>Prepare an emergency kit, protect important documents and monitor official warnings.</p><button data-prompt="Give me a checklist of things to do before a flood." class="learn-button">Ask about preparation <span>→</span></button></article>
-                <article class="safety-card"><div class="safety-number">02</div><div class="safety-icon during">⌁</div><h3>During a flood</h3><p>Move to higher ground, avoid floodwater and follow evacuation instructions.</p><button data-prompt="What are the most important safety steps during a flood?" class="learn-button">Ask about safety <span>→</span></button></article>
-                <article class="safety-card"><div class="safety-number">03</div><div class="safety-icon after">✚</div><h3>After a flood</h3><p>Return only when authorities say it is safe. Avoid damaged areas and contaminated water.</p><button data-prompt="What precautions should I take after a flood?" class="learn-button">Ask about recovery <span>→</span></button></article>
+                    <article class="safety-card card-prepare">
+                        <div class="card-top">
+                            <span class="safety-number">01</span>
+                            <span class="safety-pill pill-blue">Fasa Awal</span>
+                        </div>
+                        <div class="safety-icon-wrapper icon-blue">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                        </div>
+                        <h3>Sebelum Banjir</h3>
+                        <p>Sediakan beg kecemasan (Grab Bag), selamatkan dokumen penting dalam beg kalis air, dan ketahui lokasi Pusat Pemindahan Sementara (PPS) terdekat.</p>
+                        <button type="button" data-prompt="Berikan saya senarai semak terperinci persediaan sebelum banjir." class="learn-button">
+                            <span>Tanya checklist persediaan</span>
+                            <b>→</b>
+                        </button>
+                    </article>
+
+                    <article class="safety-card card-during">
+                        <div class="card-top">
+                            <span class="safety-number">02</span>
+                            <span class="safety-pill pill-orange">Semasa Kejadian</span>
+                        </div>
+                        <div class="safety-icon-wrapper icon-orange">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path></svg>
+                        </div>
+                        <h3>Semasa Banjir</h3>
+                        <p>Pindah ke kawasan tinggi dengan segera. Matikan suis elektrik utama dan injap gas. Jangan sekali-kali berjalan atau meredah air banjir yang deras.</p>
+                        <button type="button" data-prompt="Apakah langkah-langkah paling kritikal semasa banjir sedang berlaku?" class="learn-button">
+                            <span>Tanya tindakan keselamatan</span>
+                            <b>→</b>
+                        </button>
+                    </article>
+
+                    <article class="safety-card card-after">
+                        <div class="card-top">
+                            <span class="safety-number">03</span>
+                            <span class="safety-pill pill-teal">Pemulihan</span>
+                        </div>
+                        <div class="safety-icon-wrapper icon-teal">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                        </div>
+                        <h3>Selepas Banjir</h3>
+                        <p>Hanya pulang selepas disahkan selamat oleh pihak berkuasa. Berhati-hati dengan haiwan berbisa, dan pastikan pendawaian elektrik diperiksa sebelum dihidupkan.</p>
+                        <button type="button" data-prompt="Apakah langkah pembersihan dan langkah keselamatan selepas air banjir surut?" class="learn-button">
+                            <span>Tanya panduan pemulihan</span>
+                            <b>→</b>
+                        </button>
+                    </article>
                 </div>
             </section>
-            </main>
+        </main>
 
-            <footer class="footer"><a class="footer-brand" href="#">Flood<span>Aware</span></a><span>Flood awareness starts with the right information.</span><span>© 2026 FloodAware · Student project</span></footer>
-        </div>
-        <script src="{{ url_for('static', filename='js/chatbot.js') }}"></script>
-    </body>
+        <!-- FOOTER -->
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-brand-col">
+                    <a class="footer-brand" href="#home">
+                        Flood<span>Aware</span>
+                    </a>
+                    <p class="footer-desc">Inisiatif kesedaran dan keselamatan bencana banjir melalui teknologi pembantu maya interaktif.</p>
+                </div>
+                <div class="footer-info-col">
+                    <span class="footer-badge">Kecemasan 999 · NADMA · APM · Bomba</span>
+                    <span class="footer-copy">© 2026 FloodAware · Projek Tugasan CSC649</span>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- CHATBOT SCRIPT -->
+    <script src="{{ url_for('static', filename='js/chatbot.js') }}"></script>
+</body>
 </html>
