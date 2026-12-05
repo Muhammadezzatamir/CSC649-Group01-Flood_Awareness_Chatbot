@@ -20,7 +20,7 @@ def chat():
     data = request.get_json(silent=True) or {}
     message = (data.get("message") or "").strip()
     if not message:
-        return jsonify({"response": "Sila taip soalan anda."}), 400
+        return jsonify({"response": "Please type your question."}), 400
     message = message[:500]
 
     # 1) Try the curated FAQ first (fast, verified answers)

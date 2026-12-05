@@ -1,90 +1,537 @@
 [
   {
-    "id": "before",
-    "keywords": ["sebelum", "sedia", "persediaan", "prepare", "before", "preparation", "langkah awal", "pelan kecemasan"],
-    "title": "Panduan Persediaan Sebelum Banjir (Before Flood):",
+    "id": "heavy_rain_en",
+    "keywords": [
+      "Can continuous heavy rain cause flooding?",
+      "continuous heavy rain",
+      "heavy rain",
+      "cause flooding",
+      "rainfall",
+      "flooding from rain"
+    ],
+    "title": "Can continuous heavy rain cause flooding?",
     "points": [
-      "<strong>Sediakan beg kecemasan:</strong> air bersih, makanan tahan lama, lampu suluh, bateri, ubat asas dan wisel.",
-      "<strong>Lindungi dokumen penting:</strong> simpan MyKad, surat beranak dan geran dalam beg kalis air.",
-      "<strong>Ketahui laluan keluar</strong> dan lokasi PPS terdekat.",
-      "<strong>Bersihkan longkang</strong> di sekeliling rumah.",
-      "<strong>Pantau amaran</strong> MetMalaysia dan portal InfoBanjir JPS."
+      "Yes. Continuous heavy rain can cause flooding, especially in low-lying areas and near riverbanks, as warned by METMalaysia."
     ]
   },
   {
-    "id": "during",
-    "keywords": ["semasa", "tengah", "sedang", "during", "happening", "terperangkap", "dalam air"],
-    "title": "Tindakan Penting Semasa Banjir (During Flood):",
+    "id": "flash_flood_en",
+    "keywords": [
+      "What can cause flash floods?",
+      "flash flood",
+      "flash floods",
+      "thunderstorm",
+      "water rise quickly"
+    ],
+    "title": "What can cause flash floods?",
     "points": [
-      "<strong>Pindah segera ke tempat tinggi.</strong> Jangan tunggu air masuk ke rumah.",
-      "<strong>Matikan suis utama elektrik dan gas</strong> jika masih selamat berbuat demikian.",
-      "<strong>JANGAN redah air banjir.</strong> Air deras boleh menumbangkan anda atau menghanyutkan kenderaan.",
-      "<strong>Jauhi tiang dan wayar elektrik</strong> kerana ada risiko renjatan.",
-      "Jika terperangkap, hubungi <strong>999</strong>."
+      "Heavy rain from thunderstorms can cause water to rise quickly and lead to flash floods."
     ]
   },
   {
-    "id": "after",
-    "keywords": ["selepas", "surut", "balik", "after", "recede", "recovery", "kembali", "pembersihan", "cuci"],
-    "title": "Langkah Keselamatan Selepas Banjir (After Flood):",
+    "id": "warning_apps_en",
+    "keywords": [
+      "Which apps can I install to stay alert before a flood?",
+      "which apps",
+      "warning apps",
+      "weather app",
+      "mycuaca",
+      "mydims",
+      "disaster alerts"
+    ],
+    "title": "Which apps can I install to stay alert before a flood?",
     "points": [
-      "<strong>Tunggu pengesahan pihak berkuasa</strong> sebelum pulang ke rumah.",
-      "<strong>Jangan hidupkan elektrik</strong> sebelum diperiksa oleh juruelektrik bertauliah.",
-      "<strong>Waspada haiwan berbisa</strong> seperti ular dan lipan.",
-      "<strong>Pakai but dan sarung tangan getah</strong> semasa membersihkan lumpur.",
-      "<strong>Didihkan air minuman</strong> untuk elak penyakit bawaan air."
-    ]
-  },
-    {
-    "id": "kit",
-    "keywords": ["kit", "beg", "beg kecemasan", "emergency kit", "barang", "bekalan"],
-    "title": "Senarai Semak Beg Kecemasan Banjir:",
-    "points": [
-      "💧 <strong>Air minuman dan makanan</strong> untuk sekurang-kurangnya 72 jam.",
-      "🔦 <strong>Lampu suluh</strong> dan bateri ganti.",
-      "🩹 <strong>Kit pertolongan cemas</strong> dan ubat peribadi.",
-      "📄 <strong>Dokumen penting</strong> dalam beg kalis air.",
-      "🔋 <strong>Powerbank</strong> yang sentiasa dicas.",
-      "📢 <strong>Wisel kecemasan.</strong>"
+      "Use METMalaysia's myCuaca app for weather warnings and NADMA's MyDIMS app for disaster alerts. Enable notifications."
     ]
   },
   {
-    "id": "numbers",
-    "keywords": ["nombor", "talian", "talian kecemasan", "nombor kecemasan", "hubungi", "call", "hotline", "emergency", "telefon", "nadma", "bomba", "polis", "apm", "999"],
-    "title": "Talian Penting Semasa Kecemasan Bencana:",
+    "id": "risk_area_en",
+    "keywords": [
+      "How can I know whether my home is in a flood-risk area?",
+      "home flood risk",
+      "flood risk area",
+      "flood prone area",
+      "is my house at risk"
+    ],
+    "title": "How can I know whether my home is in a flood-risk area?",
     "points": [
-      "🚨 <strong>Talian Kecemasan Malaysia:</strong> <a href='tel:999'>999</a>",
-      "🌐 <strong>Maklumat paras air JPS:</strong> <a href='https://publicinfobanjir.water.gov.my' target='_blank' rel='noopener'>publicinfobanjir.water.gov.my</a>"
-    ]
-  },
-    {
-    "id": "warning",
-    "keywords": ["tanda", "amaran", "warning", "paras air", "siren", "hujan lebat", "sign"],
-    "title": "Tanda-Tanda Awal Banjir:",
-    "points": [
-      "🌧️ <strong>Hujan lebat berterusan</strong> di kawasan rendah.",
-      "🌊 <strong>Paras air longkang atau sungai naik mendadak.</strong>",
-      "🔊 <strong>Siren amaran banjir</strong> berbunyi.",
-      "📱 <strong>Amaran cuaca MetMalaysia</strong> (kuning, jingga, merah)."
+      "Identify flood-prone places around your home and pay attention to official local flood information and warnings."
     ]
   },
   {
-    "id": "pps",
-    "keywords": ["pps", "pusat pemindahan", "evakuasi", "evacuation", "tempat perlindungan", "jkm"],
-    "title": "Panduan Berpindah ke Pusat Pemindahan Sementara (PPS):",
+    "id": "call_999_en",
+    "keywords": [
+      "Who should I call in Malaysia during a flood emergency?",
+      "call during emergency",
+      "who to call",
+      "flood emergency number",
+      "call 999",
+      "trapped or injured"
+    ],
+    "title": "Who should I call in Malaysia during a flood emergency?",
     "points": [
-      "PPS biasanya dibuka di dewan, sekolah atau balai raya yang diwartakan.",
-      "Bawa beg kecemasan dan daftarkan semua ahli keluarga di kaunter PPS."
+      "Call 999 if someone is trapped, injured or in immediate danger. Give the operator your location and explain what is happening."
     ]
   },
   {
-    "id": "greeting",
-    "keywords": ["hai", "hello", "hi", "salam", "assalamualaikum", "morning", "pagi", "petang"],
-    "text": "Hai! 👋 Saya pembantu maya <strong>FloodAware</strong>. Tanya saya tentang persediaan, keselamatan semasa banjir, atau langkah selepas banjir."
+    "id": "nearest_pps_en",
+    "keywords": [
+      "Should I know the nearest evacuation centre before flooding starts?",
+      "nearest evacuation centre",
+      "know nearest pps",
+      "before flooding starts",
+      "evacuation centre location"
+    ],
+    "title": "Should I know the nearest evacuation centre before flooding starts?",
+    "points": [
+      "Yes. Identify a nearby temporary evacuation centre (PPS) before a flood happens."
+    ]
   },
   {
-    "id": "thanks",
-    "keywords": ["terima kasih", "thanks", "thank you", "tq", "ok", "okay"],
-    "text": "Sama-sama! 😊 Sentiasa utamakan keselamatan diri dan keluarga."
+    "id": "pps_meaning_en",
+    "keywords": [
+      "What does PPS mean in Malaysia?",
+      "what does pps mean",
+      "meaning of pps",
+      "pps stands for",
+      "temporary evacuation centre meaning"
+    ],
+    "title": "What does PPS mean in Malaysia?",
+    "points": [
+      "PPS means Pusat Pemindahan Sementara, a temporary evacuation centre used to shelter people affected by disasters."
+    ]
+  },
+  {
+    "id": "find_pps_en",
+    "keywords": [
+      "How can I find a nearby PPS?",
+      "find nearby pps",
+      "locate pps",
+      "pps near me",
+      "nearby evacuation centre"
+    ],
+    "title": "How can I find a nearby PPS?",
+    "points": [
+      "The MyIBJKM service includes a function to view PPS locations near a disaster victim. Follow directions from local authorities."
+    ]
+  },
+  {
+    "id": "pps_registration_en",
+    "keywords": [
+      "Can I use a mobile app for PPS registration?",
+      "mobile app pps registration",
+      "register at pps app",
+      "myibjkm app",
+      "pps check in",
+      "pps check out"
+    ],
+    "title": "Can I use a mobile app for PPS registration?",
+    "points": [
+      "JKM provides the MyIBJKM app for disaster victims to manage PPS check-in and check-out. Follow the current instructions at your centre."
+    ]
+  },
+  {
+    "id": "infobencana_en",
+    "keywords": [
+      "Where can I check information about evacuation centres?",
+      "information about evacuation centres",
+      "infobencana jkm",
+      "open evacuation centres information",
+      "pps information portal"
+    ],
+    "title": "Where can I check information about evacuation centres?",
+    "points": [
+      "Use the official InfoBencana JKM portal to view disaster and PPS information."
+    ]
+  },
+  {
+    "id": "water_levels_en",
+    "keywords": [
+      "How can I check the current flood situation and river water levels in Malaysia?",
+      "current flood situation",
+      "river water levels",
+      "water level",
+      "public infobanjir",
+      "jps water level"
+    ],
+    "title": "How can I check the current flood situation and river water levels in Malaysia?",
+    "points": [
+      "Check JPS Public InfoBanjir at https://publicinfobanjir.water.gov.my/. Open Aras Air, select your state and check the nearby station and its latest update time."
+    ]
+  },
+  {
+    "id": "rainfall_en",
+    "keywords": [
+      "Where can I check rainfall observations in Malaysia?",
+      "rainfall observations",
+      "rainfall data",
+      "rain gauge observations",
+      "check rainfall"
+    ],
+    "title": "Where can I check rainfall observations in Malaysia?",
+    "points": [
+      "The JPS Public InfoBanjir portal displays rainfall observations from monitoring stations."
+    ]
+  },
+  {
+    "id": "rain_warnings_en",
+    "keywords": [
+      "Where can I get official heavy rain warnings?",
+      "official heavy rain warnings",
+      "metmalaysia warning",
+      "continuous rain warning",
+      "thunderstorm warning"
+    ],
+    "title": "Where can I get official heavy rain warnings?",
+    "points": [
+      "Check the METMalaysia website for official continuous rain and thunderstorm warnings."
+    ]
+  },
+  {
+    "id": "open_pps_en",
+    "keywords": [
+      "Where can I check current numbers of open evacuation centres?",
+      "number of open evacuation centres",
+      "open pps",
+      "currently open pps",
+      "how many evacuation centres"
+    ],
+    "title": "Where can I check current numbers of open evacuation centres?",
+    "points": [
+      "Check InfoBencana JKM for updated PPS information."
+    ]
+  },
+  {
+    "id": "emergency_kit_en",
+    "keywords": [
+      "What should I pack in a flood emergency kit?",
+      "pack emergency kit",
+      "flood emergency kit",
+      "what to pack",
+      "emergency bag items"
+    ],
+    "title": "What should I pack in a flood emergency kit?",
+    "points": [
+      "Pack drinking water, long-lasting food, regular medicines, a first aid kit, a torch with spare batteries, a phone charger, spare clothes and copies of important documents in a waterproof pouch. Keep the bag easy to reach."
+    ]
+  },
+  {
+    "id": "documents_en",
+    "keywords": [
+      "What important documents should I keep ready for flood evacuation?",
+      "important documents",
+      "documents for evacuation",
+      "waterproof pouch documents",
+      "medical records evacuation"
+    ],
+    "title": "What important documents should I keep ready for flood evacuation?",
+    "points": [
+      "Keep your MyKad or passport, key medical records and a list of your medicines and doses in a waterproof pouch. Keep digital copies if possible. Take it only if it is ready and safe to grab."
+    ]
+  },
+  {
+    "id": "vehicle_en",
+    "keywords": [
+      "Where should I park my car or motorcycle if flooding is expected?",
+      "park car",
+      "park motorcycle",
+      "vehicle parking",
+      "higher ground parking",
+      "flood expected"
+    ],
+    "title": "Where should I park my car or motorcycle if flooding is expected?",
+    "points": [
+      "Move it early to a safe parking spot on higher ground if the route is clear. Avoid driving or riding through floodwater. If authorities tell you to evacuate, leave promptly even if you must leave the vehicle behind."
+    ]
+  },
+  {
+    "id": "pets_en",
+    "keywords": [
+      "What should I do with my pet if I need to leave home during a flood?",
+      "pet during flood",
+      "evacuate with pet",
+      "take pet",
+      "pets at pps",
+      "cat carrier dog leash"
+    ],
+    "title": "What should I do with my pet if I need to leave home during a flood?",
+    "points": [
+      "Move your pet early if safe. Use a secure carrier for a cat or a leash for a dog. Check with PPS staff before bringing pets. If pets cannot be accepted, arrange care with a trusted person outside the flooded area. Bring food, clean water and medicines. Follow evacuation orders promptly."
+    ]
+  },
+  {
+    "id": "children_en",
+    "keywords": [
+      "How can I protect children during a flood?",
+      "protect children",
+      "children during flood",
+      "kids flood safety",
+      "children floodwater"
+    ],
+    "title": "How can I protect children during a flood?",
+    "points": [
+      "Keep children supervised and together with family members. Do not let them play in floodwater."
+    ]
+  },
+  {
+    "id": "electrical_appliances_en",
+    "keywords": [
+      "Should I inspect electrical appliances after a flood?",
+      "inspect electrical appliances",
+      "electrical appliances after flood",
+      "turn appliances on",
+      "electrical damage"
+    ],
+    "title": "Should I inspect electrical appliances after a flood?",
+    "points": [
+      "Yes. Floodwater may damage switches and appliances. Have them checked for safety before turning them on."
+    ]
+  },
+  {
+    "id": "older_adults_en",
+    "keywords": [
+      "How can I help older adults evacuate safely during a flood?",
+      "older adults evacuate",
+      "elderly evacuation",
+      "help elderly during flood",
+      "walking aids wheelchair"
+    ],
+    "title": "How can I help older adults evacuate safely during a flood?",
+    "points": [
+      "Arrange transport and someone to help before the water rises. Bring regular medicines, a medicine list with doses, and walking aids or wheelchairs. Tell PPS staff about medical or mobility needs."
+    ]
+  },
+  {
+    "id": "safe_water_en",
+    "keywords": [
+      "What water is safe to drink during or after flooding?",
+      "safe water to drink",
+      "drinking water during flood",
+      "boiled water",
+      "treated bottled water"
+    ],
+    "title": "What water is safe to drink during or after flooding?",
+    "points": [
+      "Use treated bottled water or water that has been properly boiled. Follow any local water safety notices."
+    ]
+  },
+  {
+    "id": "contaminated_food_en",
+    "keywords": [
+      "Can I eat food that was submerged in floodwater?",
+      "food submerged",
+      "eat food after flood",
+      "food touched floodwater",
+      "contaminated food"
+    ],
+    "title": "Can I eat food that was submerged in floodwater?",
+    "points": [
+      "No. Throw away food that was submerged in floodwater because it may be contaminated."
+    ]
+  },
+  {
+    "id": "avoid_floodwater_en",
+    "keywords": [
+      "Is it safe to walk or drive through floodwater?",
+      "walk through floodwater",
+      "drive through floodwater",
+      "safe to cross floodwater",
+      "cross flooded road"
+    ],
+    "title": "Is it safe to walk or drive through floodwater?",
+    "points": [
+      "No. Avoid walking or driving through floodwater. Follow directions from the authorities and use a route that avoids flooded areas."
+    ]
+  },
+  {
+    "id": "evacuation_order_en",
+    "keywords": [
+      "What should I do if authorities tell me to evacuate?",
+      "authorities tell me evacuate",
+      "evacuation order",
+      "told to evacuate",
+      "leave home order"
+    ],
+    "title": "What should I do if authorities tell me to evacuate?",
+    "points": [
+      "Evacuate promptly to the designated safe location or PPS and follow instructions from the authorities."
+    ]
+  },
+  {
+    "id": "leave_house_en",
+    "keywords": [
+      "What should I do before leaving my house during a flood?",
+      "before leaving house",
+      "leave home during flood",
+      "switch off electricity gas water",
+      "prepare house evacuation"
+    ],
+    "title": "What should I do before leaving my house during a flood?",
+    "points": [
+      "Follow the evacuation order and leave promptly. Take your emergency bag if ready and safe to grab. Switch off the main electricity, gas and water only if safe. Stay away from switches or electrical equipment in or near floodwater."
+    ]
+  },
+  {
+    "id": "illness_prevention_en",
+    "keywords": [
+      "How can I avoid getting sick after a flood?",
+      "avoid getting sick",
+      "prevent illness after flood",
+      "cleaning up after flood",
+      "wash hands boots gloves"
+    ],
+    "title": "How can I avoid getting sick after a flood?",
+    "points": [
+      "Wash your hands with soap and clean water. Wear rubber boots and gloves during cleanup, avoid direct contact with floodwater, drink safe water and discard food that touched floodwater."
+    ]
+  },
+  {
+    "id": "medical_help_en",
+    "keywords": [
+      "When should I seek medical help after a flood?",
+      "seek medical help",
+      "medical care after flood",
+      "fever diarrhoea vomiting",
+      "feel unwell after flood"
+    ],
+    "title": "When should I seek medical help after a flood?",
+    "points": [
+      "Seek medical care promptly if you have fever, diarrhoea, vomiting or feel unwell after flood exposure."
+    ]
+  },
+  {
+    "id": "after_water_recedes_en",
+    "keywords": [
+      "What should I do after the floodwater goes down?",
+      "after floodwater goes down",
+      "water recedes",
+      "return after flood",
+      "after flood"
+    ],
+    "title": "What should I do after the floodwater goes down?",
+    "points": [
+      "Wait for authorities to say it is safe to return. Look for damage such as cracks before entering. Stay away from damaged electrical equipment and have it checked before use. Wear gloves and rubber boots when cleaning up."
+    ]
+  },
+  {
+    "id": "greeting_en",
+    "keywords": [
+      "hello",
+      "hi",
+      "good morning",
+      "good afternoon",
+      "good evening"
+    ],
+    "text": "Hello! 👋 I am FloodAware, your virtual flood awareness assistant. Ask me about flood preparation, safety during floods or what to do after a flood."
+  },
+  {
+    "id": "thanks_en",
+    "keywords": [
+      "thank you",
+      "thanks",
+      "thankyou"
+    ],
+    "text": "You're welcome! 😊 Always put your safety and your family's safety first."
+  },
+  {
+    "id": "early_signs_en",
+    "keywords": [
+      "What are the early signs of flooding?",
+      "early signs of flooding",
+      "flood warning signs",
+      "water level rising",
+      "flood siren",
+      "heavy rain warning"
+    ],
+    "title": "What are the early signs of flooding?",
+    "points": [
+      "Watch for continuous heavy rain, rapidly rising water in drains or rivers, flood warning sirens and official weather warnings from METMalaysia. Move to a safer, higher place and follow instructions from the authorities."
+    ]
+  },
+  {
+    "id": "home_flood_threat_action_en",
+    "keywords": [
+      "My house might get flooded. What should I do?",
+      "my house might get flooded",
+      "my house may get flooded",
+      "my home might flood",
+      "house might flood",
+      "what should i do if my house floods",
+      "what to do if my home is flooding",
+      "flood water is approaching my house",
+      "water is entering my house",
+      "flood is coming to my home",
+      "my house is at risk of flooding",
+      "my house may flood",
+      "my hous might get flooded",
+      "my hous may flood",
+      "my house mite flood",
+      "my home is floodng",
+      "my house is floodin",
+      "flood is comin to my house",
+      "flood is comming to my home",
+      "wat should i do if my house floods",
+      "what shoud i do if my home floods",
+      "my house could get floded",
+      "water is geting into my house",
+      "my house is in a flood risk area",
+      "my hous is at risk of flooding",
+      "my home might be floded",
+      "my house is going to flood",
+      "flood water coming to my house",
+      "my hous might get floded, what shoud i do",
+      "my hous might get floded",
+      "my house might get floded",
+      "my hous is floodng what shoud i do",
+      "what shoud i do if my hous is flooding",
+      "water is rising",
+      "rising water",
+      "what to do when water rises"
+    ],
+    "title": "What should I do if my home may be flooded?",
+    "points": [
+      "Monitor official warnings and follow instructions from local authorities. Prepare to evacuate and identify the designated safe location or nearest temporary evacuation centre (PPS).",
+      "If water is rising or authorities order evacuation, move promptly to a safe, higher place. Do not walk or drive through floodwater.",
+      "Switch off the main electricity only if it is safe to do so; stay away from electrical equipment in or near floodwater. Call 999 if trapped, injured or in immediate danger."
+    ]
+  },
+  {
+    "id": "before_flood_en",
+    "keywords": [
+      "What preparations should I make before a flood occurs?",
+      "Give me a detailed preparation checklist before a flood.",
+      "before a flood",
+      "before flood",
+      "flood preparation",
+      "preparation checklist",
+      "prepare for a flood"
+    ],
+    "title": "What preparations should I make before a flood occurs?",
+    "points": [
+      "Prepare an emergency kit (grab bag) with drinking water, non-perishable food, medicines, flashlight, whistle, and powerbank.",
+      "Keep important documents such as MyKad, passport, and medical records in a waterproof pouch.",
+      "Identify your nearest Temporary Evacuation Centre (PPS) and safe evacuation routes on higher ground.",
+      "Move electrical appliances, furniture, and valuables to higher places.",
+      "Install official warning apps such as myCuaca (METMalaysia) and MyDIMS (NADMA), and monitor JPS Public InfoBanjir."
+    ]
+  },
+  {
+    "id": "during_flood_en",
+    "keywords": [
+      "What are the safety steps to take during a flood?",
+      "What are the most critical safety steps during a flood?",
+      "during a flood",
+      "during flood",
+      "safety steps during flood",
+      "critical safety steps"
+    ],
+    "title": "What are the safety steps to take during a flood?",
+    "points": [
+      "Move to higher ground immediately when water rises or authorities issue an evacuation order.",
+      "Switch off the main electricity, gas, and water supply only if it is safe to do so.",
+      "Never walk or drive through fast-flowing floodwater, and stay away from fallen power lines or submerged electrical equipment.",
+      "Keep children supervised and never let them play in floodwater.",
+      "Call 999 immediately if someone is trapped, injured, or in immediate danger."
+    ]
   }
 ]
