@@ -2,11 +2,11 @@ from src.chatbot import FALLBACK, get_answer
 
 
 def test_after_flood_question():
-    assert "Selepas Banjir" in get_answer("apa buat selepas banjir")
+    assert "floodwater goes down" in get_answer("what should I do after flood")
 
 
 def test_emergency_contacts_question():
-    assert "999" in get_answer("talian kecemasan banjir")
+    assert "999" in get_answer("flood emergency number")
 
 
 def test_short_keyword_not_matched_inside_word():
@@ -15,4 +15,4 @@ def test_short_keyword_not_matched_inside_word():
 
 
 def test_unknown_question_returns_fallback():
-    assert get_answer("resepi nasi lemak") == FALLBACK
+    assert get_answer("nasi lemak recipe") == FALLBACK

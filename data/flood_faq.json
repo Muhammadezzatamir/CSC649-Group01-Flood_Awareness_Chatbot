@@ -15,21 +15,6 @@
     ]
   },
   {
-    "id": "heavy_rain_ms",
-    "keywords": [
-      "Adakah hujan lebat berterusan boleh menyebabkan banjir?",
-      "hujan lebat berterusan",
-      "hujan berterusan",
-      "hujan lebat",
-      "punca banjir",
-      "banjir akibat hujan"
-    ],
-    "title": "Adakah hujan lebat berterusan boleh menyebabkan banjir?",
-    "points": [
-      "Ya. Hujan lebat berterusan boleh menyebabkan banjir, terutamanya di kawasan rendah dan berhampiran tebing sungai, seperti yang diberi amaran oleh METMalaysia."
-    ]
-  },
-  {
     "id": "flash_flood_en",
     "keywords": [
       "What can cause flash floods?",
@@ -41,20 +26,6 @@
     "title": "What can cause flash floods?",
     "points": [
       "Heavy rain from thunderstorms can cause water to rise quickly and lead to flash floods."
-    ]
-  },
-  {
-    "id": "flash_flood_ms",
-    "keywords": [
-      "Apakah yang boleh menyebabkan banjir kilat?",
-      "banjir kilat",
-      "ribut petir",
-      "air naik cepat",
-      "air naik mendadak"
-    ],
-    "title": "Apakah yang boleh menyebabkan banjir kilat?",
-    "points": [
-      "Hujan lebat akibat ribut petir boleh menyebabkan air naik dengan cepat lalu mengakibatkan banjir kilat."
     ]
   },
   {
@@ -74,22 +45,6 @@
     ]
   },
   {
-    "id": "warning_apps_ms",
-    "keywords": [
-      "Apakah aplikasi yang boleh dipasang untuk mendapatkan amaran sebelum banjir?",
-      "aplikasi amaran",
-      "aplikasi cuaca",
-      "mycuaca",
-      "mydims",
-      "amaran bencana",
-      "aplikasi sebelum banjir"
-    ],
-    "title": "Apakah aplikasi yang boleh dipasang untuk mendapatkan amaran sebelum banjir?",
-    "points": [
-      "Gunakan aplikasi myCuaca METMalaysia untuk amaran cuaca dan MyDIMS NADMA untuk amaran bencana. Aktifkan notifikasi."
-    ]
-  },
-  {
     "id": "risk_area_en",
     "keywords": [
       "How can I know whether my home is in a flood-risk area?",
@@ -101,20 +56,6 @@
     "title": "How can I know whether my home is in a flood-risk area?",
     "points": [
       "Identify flood-prone places around your home and pay attention to official local flood information and warnings."
-    ]
-  },
-  {
-    "id": "risk_area_ms",
-    "keywords": [
-      "Bagaimanakah saya boleh mengetahui sama ada rumah saya berada di kawasan berisiko banjir?",
-      "kawasan risiko banjir",
-      "kawasan berisiko banjir",
-      "rumah berisiko",
-      "kawasan mudah banjir"
-    ],
-    "title": "Bagaimanakah saya boleh mengetahui sama ada rumah saya berada di kawasan berisiko banjir?",
-    "points": [
-      "Kenal pasti kawasan mudah banjir di sekitar rumah dan ikuti maklumat serta amaran banjir rasmi setempat."
     ]
   },
   {
@@ -133,22 +74,6 @@
     ]
   },
   {
-    "id": "call_999_ms",
-    "keywords": [
-      "Siapakah yang perlu saya hubungi semasa kecemasan banjir di Malaysia?",
-      "hubungi semasa kecemasan",
-      "nombor kecemasan banjir",
-      "telefon 999",
-      "hubungi 999",
-      "terperangkap",
-      "cedera"
-    ],
-    "title": "Siapakah yang perlu saya hubungi semasa kecemasan banjir di Malaysia?",
-    "points": [
-      "Hubungi 999 jika seseorang terperangkap, cedera atau berada dalam bahaya segera. Berikan lokasi dan terangkan keadaan kepada operator."
-    ]
-  },
-  {
     "id": "nearest_pps_en",
     "keywords": [
       "Should I know the nearest evacuation centre before flooding starts?",
@@ -160,20 +85,6 @@
     "title": "Should I know the nearest evacuation centre before flooding starts?",
     "points": [
       "Yes. Identify a nearby temporary evacuation centre (PPS) before a flood happens."
-    ]
-  },
-  {
-    "id": "nearest_pps_ms",
-    "keywords": [
-      "Perlukah saya mengetahui lokasi PPS terdekat sebelum banjir bermula?",
-      "pps terdekat",
-      "lokasi pusat pemindahan",
-      "sebelum banjir bermula",
-      "pusat pemindahan terdekat"
-    ],
-    "title": "Perlukah saya mengetahui lokasi PPS terdekat sebelum banjir bermula?",
-    "points": [
-      "Ya. Kenal pasti lokasi Pusat Pemindahan Sementara (PPS) yang berdekatan sebelum banjir berlaku."
     ]
   },
   {
@@ -191,20 +102,6 @@
     ]
   },
   {
-    "id": "pps_meaning_ms",
-    "keywords": [
-      "Apakah maksud PPS di Malaysia?",
-      "maksud pps",
-      "apa itu pps",
-      "pps bermaksud",
-      "maksud pusat pemindahan sementara"
-    ],
-    "title": "Apakah maksud PPS di Malaysia?",
-    "points": [
-      "PPS bermaksud Pusat Pemindahan Sementara, iaitu tempat perlindungan sementara untuk orang yang terjejas akibat bencana."
-    ]
-  },
-  {
     "id": "find_pps_en",
     "keywords": [
       "How can I find a nearby PPS?",
@@ -216,20 +113,6 @@
     "title": "How can I find a nearby PPS?",
     "points": [
       "The MyIBJKM service includes a function to view PPS locations near a disaster victim. Follow directions from local authorities."
-    ]
-  },
-  {
-    "id": "find_pps_ms",
-    "keywords": [
-      "Bagaimanakah saya boleh mencari PPS yang berdekatan?",
-      "cari pps",
-      "pps berdekatan",
-      "pps berhampiran",
-      "lokasi pps"
-    ],
-    "title": "Bagaimanakah saya boleh mencari PPS yang berdekatan?",
-    "points": [
-      "Perkhidmatan MyIBJKM mempunyai fungsi untuk melihat lokasi PPS berhampiran mangsa bencana. Ikuti arahan pihak berkuasa tempatan."
     ]
   },
   {
@@ -248,21 +131,6 @@
     ]
   },
   {
-    "id": "pps_registration_ms",
-    "keywords": [
-      "Bolehkah saya menggunakan aplikasi mudah alih untuk pendaftaran PPS?",
-      "aplikasi daftar pps",
-      "pendaftaran pps",
-      "aplikasi myibjkm",
-      "daftar masuk pps",
-      "daftar keluar pps"
-    ],
-    "title": "Bolehkah saya menggunakan aplikasi mudah alih untuk pendaftaran PPS?",
-    "points": [
-      "JKM menyediakan aplikasi MyIBJKM untuk mangsa bencana mengurus daftar masuk dan daftar keluar PPS. Ikuti arahan semasa di pusat anda."
-    ]
-  },
-  {
     "id": "infobencana_en",
     "keywords": [
       "Where can I check information about evacuation centres?",
@@ -274,20 +142,6 @@
     "title": "Where can I check information about evacuation centres?",
     "points": [
       "Use the official InfoBencana JKM portal to view disaster and PPS information."
-    ]
-  },
-  {
-    "id": "infobencana_ms",
-    "keywords": [
-      "Di manakah saya boleh menyemak maklumat tentang pusat pemindahan?",
-      "maklumat pusat pemindahan",
-      "portal infobencana jkm",
-      "maklumat pps",
-      "pusat pemindahan dibuka"
-    ],
-    "title": "Di manakah saya boleh menyemak maklumat tentang pusat pemindahan?",
-    "points": [
-      "Gunakan portal rasmi InfoBencana JKM untuk melihat maklumat bencana dan PPS."
     ]
   },
   {
@@ -306,22 +160,6 @@
     ]
   },
   {
-    "id": "water_levels_ms",
-    "keywords": [
-      "Bagaimanakah saya boleh menyemak keadaan banjir semasa dan paras air sungai di Malaysia?",
-      "keadaan banjir semasa",
-      "paras air sungai",
-      "aras air",
-      "public infobanjir",
-      "paras sungai",
-      "jps"
-    ],
-    "title": "Bagaimanakah saya boleh menyemak keadaan banjir semasa dan paras air sungai di Malaysia?",
-    "points": [
-      "Semak JPS Public InfoBanjir di https://publicinfobanjir.water.gov.my/. Buka Aras Air, pilih negeri anda dan semak stesen berhampiran serta masa kemas kini terkini."
-    ]
-  },
-  {
     "id": "rainfall_en",
     "keywords": [
       "Where can I check rainfall observations in Malaysia?",
@@ -333,20 +171,6 @@
     "title": "Where can I check rainfall observations in Malaysia?",
     "points": [
       "The JPS Public InfoBanjir portal displays rainfall observations from monitoring stations."
-    ]
-  },
-  {
-    "id": "rainfall_ms",
-    "keywords": [
-      "Di manakah saya boleh menyemak pemerhatian taburan hujan di Malaysia?",
-      "pemerhatian hujan",
-      "data taburan hujan",
-      "semak hujan",
-      "bacaan hujan"
-    ],
-    "title": "Di manakah saya boleh menyemak pemerhatian taburan hujan di Malaysia?",
-    "points": [
-      "Portal JPS Public InfoBanjir memaparkan pemerhatian hujan daripada stesen pemantauan."
     ]
   },
   {
@@ -364,20 +188,6 @@
     ]
   },
   {
-    "id": "rain_warnings_ms",
-    "keywords": [
-      "Di manakah saya boleh mendapatkan amaran rasmi hujan lebat?",
-      "amaran rasmi hujan lebat",
-      "amaran metmalaysia",
-      "amaran hujan berterusan",
-      "amaran ribut petir"
-    ],
-    "title": "Di manakah saya boleh mendapatkan amaran rasmi hujan lebat?",
-    "points": [
-      "Semak laman web METMalaysia untuk amaran rasmi hujan berterusan dan ribut petir."
-    ]
-  },
-  {
     "id": "open_pps_en",
     "keywords": [
       "Where can I check current numbers of open evacuation centres?",
@@ -389,20 +199,6 @@
     "title": "Where can I check current numbers of open evacuation centres?",
     "points": [
       "Check InfoBencana JKM for updated PPS information."
-    ]
-  },
-  {
-    "id": "open_pps_ms",
-    "keywords": [
-      "Di manakah saya boleh menyemak jumlah pusat pemindahan yang sedang dibuka?",
-      "jumlah pps dibuka",
-      "pps yang dibuka",
-      "pusat pemindahan dibuka",
-      "bilangan pusat pemindahan"
-    ],
-    "title": "Di manakah saya boleh menyemak jumlah pusat pemindahan yang sedang dibuka?",
-    "points": [
-      "Semak InfoBencana JKM untuk mendapatkan maklumat PPS yang terkini."
     ]
   },
   {
@@ -420,20 +216,6 @@
     ]
   },
   {
-    "id": "emergency_kit_ms",
-    "keywords": [
-      "Apakah yang perlu saya masukkan ke dalam beg kecemasan banjir?",
-      "isi beg kecemasan",
-      "beg kecemasan banjir",
-      "barang perlu dibawa",
-      "barang beg kecemasan"
-    ],
-    "title": "Apakah yang perlu saya masukkan ke dalam beg kecemasan banjir?",
-    "points": [
-      "Sediakan air minuman, makanan tahan lama, ubat biasa, kit pertolongan cemas, lampu suluh dengan bateri tambahan, pengecas telefon, pakaian ganti dan salinan dokumen penting dalam bekas kalis air. Simpan beg di tempat yang mudah dicapai."
-    ]
-  },
-  {
     "id": "documents_en",
     "keywords": [
       "What important documents should I keep ready for flood evacuation?",
@@ -445,20 +227,6 @@
     "title": "What important documents should I keep ready for flood evacuation?",
     "points": [
       "Keep your MyKad or passport, key medical records and a list of your medicines and doses in a waterproof pouch. Keep digital copies if possible. Take it only if it is ready and safe to grab."
-    ]
-  },
-  {
-    "id": "documents_ms",
-    "keywords": [
-      "Apakah dokumen penting yang perlu disediakan untuk pemindahan banjir?",
-      "dokumen penting",
-      "dokumen pemindahan",
-      "dokumen kalis air",
-      "rekod perubatan"
-    ],
-    "title": "Apakah dokumen penting yang perlu disediakan untuk pemindahan banjir?",
-    "points": [
-      "Simpan MyKad atau pasport, rekod perubatan penting serta senarai ubat dan dos dalam bekas kalis air. Simpan salinan digital jika boleh. Bawa bekas itu jika sudah tersedia dan selamat untuk dicapai."
     ]
   },
   {
@@ -477,21 +245,6 @@
     ]
   },
   {
-    "id": "vehicle_ms",
-    "keywords": [
-      "Di manakah saya patut meletakkan kereta atau motosikal jika banjir dijangka berlaku?",
-      "letak kereta",
-      "parkir motosikal",
-      "kenderaan",
-      "tempat tinggi",
-      "banjir dijangka"
-    ],
-    "title": "Di manakah saya patut meletakkan kereta atau motosikal jika banjir dijangka berlaku?",
-    "points": [
-      "Alihkan kenderaan lebih awal ke tempat parkir yang selamat dan lebih tinggi jika laluan jelas. Jangan pandu atau tunggang melalui air banjir. Jika pihak berkuasa mengarahkan pemindahan, beredar segera walaupun kenderaan terpaksa ditinggalkan."
-    ]
-  },
-  {
     "id": "pets_en",
     "keywords": [
       "What should I do with my pet if I need to leave home during a flood?",
@@ -504,21 +257,6 @@
     "title": "What should I do with my pet if I need to leave home during a flood?",
     "points": [
       "Move your pet early if safe. Use a secure carrier for a cat or a leash for a dog. Check with PPS staff before bringing pets. If pets cannot be accepted, arrange care with a trusted person outside the flooded area. Bring food, clean water and medicines. Follow evacuation orders promptly."
-    ]
-  },
-  {
-    "id": "pets_ms",
-    "keywords": [
-      "Apakah yang perlu saya lakukan terhadap haiwan peliharaan jika perlu meninggalkan rumah semasa banjir?",
-      "haiwan peliharaan semasa banjir",
-      "pindah dengan haiwan",
-      "bawa haiwan",
-      "haiwan di pps",
-      "kucing anjing"
-    ],
-    "title": "Apakah yang perlu saya lakukan terhadap haiwan peliharaan jika perlu meninggalkan rumah semasa banjir?",
-    "points": [
-      "Pindahkan haiwan peliharaan lebih awal jika selamat. Gunakan bekas yang kukuh untuk kucing atau tali untuk anjing. Semak dengan petugas PPS sebelum membawa haiwan. Jika haiwan tidak dibenarkan, aturkan penjagaan oleh orang dipercayai di luar kawasan banjir. Bawa makanan, air bersih dan ubat. Patuhi arahan pemindahan segera."
     ]
   },
   {
@@ -536,20 +274,6 @@
     ]
   },
   {
-    "id": "children_ms",
-    "keywords": [
-      "Bagaimanakah saya boleh melindungi kanak-kanak semasa banjir?",
-      "lindungi kanak-kanak",
-      "keselamatan anak",
-      "kanak-kanak semasa banjir",
-      "anak bermain air banjir"
-    ],
-    "title": "Bagaimanakah saya boleh melindungi kanak-kanak semasa banjir?",
-    "points": [
-      "Pastikan kanak-kanak sentiasa diawasi dan bersama ahli keluarga. Jangan biarkan mereka bermain dalam air banjir."
-    ]
-  },
-  {
     "id": "electrical_appliances_en",
     "keywords": [
       "Should I inspect electrical appliances after a flood?",
@@ -561,20 +285,6 @@
     "title": "Should I inspect electrical appliances after a flood?",
     "points": [
       "Yes. Floodwater may damage switches and appliances. Have them checked for safety before turning them on."
-    ]
-  },
-  {
-    "id": "electrical_appliances_ms",
-    "keywords": [
-      "Perlukah saya memeriksa peralatan elektrik selepas banjir?",
-      "periksa peralatan elektrik",
-      "alatan elektrik selepas banjir",
-      "hidupkan peralatan",
-      "kerosakan elektrik"
-    ],
-    "title": "Perlukah saya memeriksa peralatan elektrik selepas banjir?",
-    "points": [
-      "Ya. Air banjir boleh merosakkan suis dan peralatan elektrik. Minta pemeriksaan keselamatan dilakukan sebelum menghidupkannya."
     ]
   },
   {
@@ -592,21 +302,6 @@
     ]
   },
   {
-    "id": "older_adults_ms",
-    "keywords": [
-      "Bagaimanakah saya boleh membantu warga emas berpindah dengan selamat semasa banjir?",
-      "warga emas berpindah",
-      "bantu warga emas",
-      "pemindahan orang tua",
-      "alat bantuan berjalan",
-      "kerusi roda"
-    ],
-    "title": "Bagaimanakah saya boleh membantu warga emas berpindah dengan selamat semasa banjir?",
-    "points": [
-      "Aturkan pengangkutan dan orang yang boleh membantu sebelum air naik. Bawa ubat biasa, senarai ubat berserta dos, serta alat bantuan berjalan atau kerusi roda. Maklumkan petugas PPS tentang keperluan perubatan atau pergerakan."
-    ]
-  },
-  {
     "id": "safe_water_en",
     "keywords": [
       "What water is safe to drink during or after flooding?",
@@ -618,20 +313,6 @@
     "title": "What water is safe to drink during or after flooding?",
     "points": [
       "Use treated bottled water or water that has been properly boiled. Follow any local water safety notices."
-    ]
-  },
-  {
-    "id": "safe_water_ms",
-    "keywords": [
-      "Apakah air yang selamat diminum semasa atau selepas banjir?",
-      "air selamat diminum",
-      "air minuman semasa banjir",
-      "air masak",
-      "air botol terawat"
-    ],
-    "title": "Apakah air yang selamat diminum semasa atau selepas banjir?",
-    "points": [
-      "Gunakan air botol yang dirawat atau air yang telah dididihkan dengan sempurna. Patuhi sebarang notis keselamatan air setempat."
     ]
   },
   {
@@ -649,20 +330,6 @@
     ]
   },
   {
-    "id": "contaminated_food_ms",
-    "keywords": [
-      "Bolehkah saya makan makanan yang telah ditenggelami air banjir?",
-      "makanan ditenggelami",
-      "makan makanan selepas banjir",
-      "makanan terkena air banjir",
-      "makanan tercemar"
-    ],
-    "title": "Bolehkah saya makan makanan yang telah ditenggelami air banjir?",
-    "points": [
-      "Tidak. Buang makanan yang telah ditenggelami air banjir kerana makanan itu mungkin tercemar."
-    ]
-  },
-  {
     "id": "avoid_floodwater_en",
     "keywords": [
       "Is it safe to walk or drive through floodwater?",
@@ -674,20 +341,6 @@
     "title": "Is it safe to walk or drive through floodwater?",
     "points": [
       "No. Avoid walking or driving through floodwater. Follow directions from the authorities and use a route that avoids flooded areas."
-    ]
-  },
-  {
-    "id": "avoid_floodwater_ms",
-    "keywords": [
-      "Adakah selamat untuk berjalan atau memandu meredah air banjir?",
-      "redah air banjir",
-      "pandu dalam air banjir",
-      "lintas jalan banjir",
-      "selamat meredah"
-    ],
-    "title": "Adakah selamat untuk berjalan atau memandu meredah air banjir?",
-    "points": [
-      "Tidak. Elakkan berjalan atau memandu meredah air banjir. Ikuti arahan pihak berkuasa dan gunakan laluan yang tidak dinaiki air."
     ]
   },
   {
@@ -705,20 +358,6 @@
     ]
   },
   {
-    "id": "evacuation_order_ms",
-    "keywords": [
-      "Apakah yang perlu saya lakukan jika pihak berkuasa mengarahkan pemindahan?",
-      "arahan berpindah",
-      "arahan pemindahan",
-      "pihak berkuasa suruh pindah",
-      "diarah berpindah"
-    ],
-    "title": "Apakah yang perlu saya lakukan jika pihak berkuasa mengarahkan pemindahan?",
-    "points": [
-      "Berpindahlah segera ke lokasi selamat atau PPS yang ditetapkan dan patuhi arahan pihak berkuasa."
-    ]
-  },
-  {
     "id": "leave_house_en",
     "keywords": [
       "What should I do before leaving my house during a flood?",
@@ -730,20 +369,6 @@
     "title": "What should I do before leaving my house during a flood?",
     "points": [
       "Follow the evacuation order and leave promptly. Take your emergency bag if ready and safe to grab. Switch off the main electricity, gas and water only if safe. Stay away from switches or electrical equipment in or near floodwater."
-    ]
-  },
-  {
-    "id": "leave_house_ms",
-    "keywords": [
-      "Apakah yang perlu saya lakukan sebelum meninggalkan rumah semasa banjir?",
-      "sebelum keluar rumah",
-      "tinggalkan rumah semasa banjir",
-      "tutup elektrik gas air",
-      "persediaan keluar rumah"
-    ],
-    "title": "Apakah yang perlu saya lakukan sebelum meninggalkan rumah semasa banjir?",
-    "points": [
-      "Patuhi arahan pemindahan dan beredar segera. Bawa beg kecemasan jika sudah tersedia dan selamat dicapai. Tutup bekalan elektrik utama, gas dan air hanya jika selamat. Jauhi suis atau peralatan elektrik di dalam atau berhampiran air banjir."
     ]
   },
   {
@@ -761,20 +386,6 @@
     ]
   },
   {
-    "id": "illness_prevention_ms",
-    "keywords": [
-      "Bagaimanakah saya boleh mengelakkan penyakit selepas banjir?",
-      "elak penyakit selepas banjir",
-      "mencegah penyakit",
-      "pembersihan selepas banjir",
-      "basuh tangan but sarung tangan"
-    ],
-    "title": "Bagaimanakah saya boleh mengelakkan penyakit selepas banjir?",
-    "points": [
-      "Basuh tangan dengan sabun dan air bersih. Pakai but getah dan sarung tangan semasa pembersihan, elakkan sentuhan langsung dengan air banjir, minum air selamat dan buang makanan yang terkena air banjir."
-    ]
-  },
-  {
     "id": "medical_help_en",
     "keywords": [
       "When should I seek medical help after a flood?",
@@ -786,20 +397,6 @@
     "title": "When should I seek medical help after a flood?",
     "points": [
       "Seek medical care promptly if you have fever, diarrhoea, vomiting or feel unwell after flood exposure."
-    ]
-  },
-  {
-    "id": "medical_help_ms",
-    "keywords": [
-      "Bilakah saya perlu mendapatkan rawatan perubatan selepas banjir?",
-      "dapatkan rawatan",
-      "rawatan selepas banjir",
-      "demam cirit-birit muntah",
-      "tidak sihat selepas banjir"
-    ],
-    "title": "Bilakah saya perlu mendapatkan rawatan perubatan selepas banjir?",
-    "points": [
-      "Dapatkan rawatan perubatan dengan segera jika anda mengalami demam, cirit-birit, muntah atau berasa tidak sihat selepas terdedah kepada banjir."
     ]
   },
   {
@@ -817,20 +414,6 @@
     ]
   },
   {
-    "id": "after_water_recedes_ms",
-    "keywords": [
-      "Apakah yang perlu saya lakukan selepas air banjir surut?",
-      "selepas air banjir surut",
-      "air surut",
-      "selepas banjir",
-      "kembali selepas banjir"
-    ],
-    "title": "Apakah yang perlu saya lakukan selepas air banjir surut?",
-    "points": [
-      "Tunggu sehingga pihak berkuasa mengesahkan keadaan selamat untuk pulang. Periksa kerosakan seperti rekahan sebelum masuk. Jauhi peralatan elektrik yang rosak dan minta ia diperiksa sebelum digunakan. Pakai sarung tangan dan but getah semasa pembersihan."
-    ]
-  },
-  {
     "id": "greeting_en",
     "keywords": [
       "hello",
@@ -842,18 +425,6 @@
     "text": "Hello! 👋 I am FloodAware, your virtual flood awareness assistant. Ask me about flood preparation, safety during floods or what to do after a flood."
   },
   {
-    "id": "greeting_ms",
-    "keywords": [
-      "hai",
-      "helo",
-      "salam",
-      "assalamualaikum",
-      "selamat pagi",
-      "selamat petang"
-    ],
-    "text": "Hai! 👋 Saya FloodAware, pembantu maya kesedaran banjir anda. Tanya saya tentang persediaan, keselamatan semasa banjir atau tindakan selepas banjir."
-  },
-  {
     "id": "thanks_en",
     "keywords": [
       "thank you",
@@ -861,15 +432,6 @@
       "thankyou"
     ],
     "text": "You're welcome! 😊 Always put your safety and your family's safety first."
-  },
-  {
-    "id": "thanks_ms",
-    "keywords": [
-      "terima kasih",
-      "tq",
-      "sama-sama"
-    ],
-    "text": "Sama-sama! 😊 Sentiasa utamakan keselamatan diri dan keluarga."
   },
   {
     "id": "early_signs_en",
@@ -884,74 +446,6 @@
     "title": "What are the early signs of flooding?",
     "points": [
       "Watch for continuous heavy rain, rapidly rising water in drains or rivers, flood warning sirens and official weather warnings from METMalaysia. Move to a safer, higher place and follow instructions from the authorities."
-    ]
-  },
-  {
-    "id": "early_signs_ms",
-    "keywords": [
-      "Apakah tanda-tanda awal banjir?",
-      "tanda awal banjir",
-      "tanda-tanda banjir",
-      "paras air naik",
-      "siren banjir",
-      "amaran hujan lebat"
-    ],
-    "title": "Apakah tanda-tanda awal banjir?",
-    "points": [
-      "Perhatikan hujan lebat berterusan, paras air longkang atau sungai yang naik dengan cepat, siren amaran banjir dan amaran cuaca rasmi daripada METMalaysia. Berpindahlah ke tempat yang lebih selamat dan tinggi serta ikuti arahan pihak berkuasa."
-    ]
-  },
-  {
-    "id": "rising_water_action_ms",
-    "keywords": [
-      "air naik, kena buat apa",
-      "air naik kena buat apa",
-      "air naik",
-      "air dah naik",
-      "air semakin naik",
-      "air mula naik",
-      "air masuk rumah",
-      "air banjir masuk rumah",
-      "banjir dah nak masuk",
-      "apa perlu buat bila air naik",
-      "kena buat apa bila banjir",
-      "tolong air naik",
-      "air dh naik",
-      "air da naik",
-      "banjer",
-      "air dah naek",
-      "air naek",
-      "air dh naek",
-      "air dah naik cepat",
-      "air dah masuk umah",
-      "rumah dah masuk air",
-      "rumah sy nak banjir",
-      "rumah saya nk banjir",
-      "apa nk buat bila air naik",
-      "banjr",
-      "banjirrr",
-      "banjir kilat dah nak jadi",
-      "rumah sy nk banjir, kena buat apa",
-      "rumah sy nk banjir",
-      "rumah sy nak banjir, kena buat apa",
-      "rumah saya nk banjir, kena buat apa",
-      "rumah saya mungkin banjir",
-      "rumah saya nak masuk air",
-      "rumah dh masuk air",
-      "rumah sy dah masuk air",
-      "air dh naik kena buat apa",
-      "air da naek",
-      "air masuk umah",
-      "tolong rumah saya banjir",
-      "tolong rumah sy banjir",
-      "apa nk buat kalau banjir",
-      "apa nak buat kalau rumah banjir"
-    ],
-    "title": "Apakah yang perlu dilakukan apabila air mula naik?",
-    "points": [
-      "Berpindah ke tempat yang lebih tinggi dan selamat dengan segera jika air semakin naik. Jangan berjalan atau memandu meredah air banjir.",
-      "Ikuti arahan pemindahan pihak berkuasa. Tutup bekalan elektrik utama hanya jika selamat dan jangan sentuh suis atau peralatan elektrik yang terkena air.",
-      "Jika terperangkap, cedera atau berada dalam bahaya segera, hubungi 999."
     ]
   },
   {
@@ -985,18 +479,59 @@
       "my home might be floded",
       "my house is going to flood",
       "flood water coming to my house",
-      "my house kena flood",
       "my hous might get floded, what shoud i do",
       "my hous might get floded",
       "my house might get floded",
       "my hous is floodng what shoud i do",
-      "what shoud i do if my hous is flooding"
+      "what shoud i do if my hous is flooding",
+      "water is rising",
+      "rising water",
+      "what to do when water rises"
     ],
     "title": "What should I do if my home may be flooded?",
     "points": [
       "Monitor official warnings and follow instructions from local authorities. Prepare to evacuate and identify the designated safe location or nearest temporary evacuation centre (PPS).",
       "If water is rising or authorities order evacuation, move promptly to a safe, higher place. Do not walk or drive through floodwater.",
       "Switch off the main electricity only if it is safe to do so; stay away from electrical equipment in or near floodwater. Call 999 if trapped, injured or in immediate danger."
+    ]
+  },
+  {
+    "id": "before_flood_en",
+    "keywords": [
+      "What preparations should I make before a flood occurs?",
+      "Give me a detailed preparation checklist before a flood.",
+      "before a flood",
+      "before flood",
+      "flood preparation",
+      "preparation checklist",
+      "prepare for a flood"
+    ],
+    "title": "What preparations should I make before a flood occurs?",
+    "points": [
+      "Prepare an emergency kit (grab bag) with drinking water, non-perishable food, medicines, flashlight, whistle, and powerbank.",
+      "Keep important documents such as MyKad, passport, and medical records in a waterproof pouch.",
+      "Identify your nearest Temporary Evacuation Centre (PPS) and safe evacuation routes on higher ground.",
+      "Move electrical appliances, furniture, and valuables to higher places.",
+      "Install official warning apps such as myCuaca (METMalaysia) and MyDIMS (NADMA), and monitor JPS Public InfoBanjir."
+    ]
+  },
+  {
+    "id": "during_flood_en",
+    "keywords": [
+      "What are the safety steps to take during a flood?",
+      "What are the most critical safety steps during a flood?",
+      "during a flood",
+      "during flood",
+      "safety steps during flood",
+      "critical safety steps"
+    ],
+    "title": "What are the safety steps to take during a flood?",
+    "points": [
+      "Move to higher ground immediately when water rises or authorities issue an evacuation order.",
+      "Switch off the main electricity, gas, and water supply only if it is safe to do so.",
+      "Never walk or drive through fast-flowing floodwater, and stay away from fallen power lines or submerged electrical equipment.",
+      "Keep children supervised and never let them play in floodwater.",
+      "Call 999 immediately if someone is trapped, injured, or in immediate danger."
     ]
   }
 ]

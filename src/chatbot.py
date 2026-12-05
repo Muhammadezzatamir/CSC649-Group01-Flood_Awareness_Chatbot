@@ -5,8 +5,8 @@ from pathlib import Path
 DATA_FILE = Path(__file__).resolve().parent.parent / "data" / "flood_faq.json"
 
 FALLBACK = (
-    "Maaf, saya belum mempunyai maklumat mengenai soalan itu.<br><br>"
-    "Untuk kecemasan yang mengancam nyawa, segera hubungi <strong>999</strong>."
+    "Sorry, I don't have information on that question yet.<br><br>"
+    "For life-threatening emergencies, please call <strong>999</strong> immediately."
 )
 
 
