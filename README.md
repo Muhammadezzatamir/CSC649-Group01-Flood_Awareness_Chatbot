@@ -1,24 +1,26 @@
-# GroupAssignmentCSC649 – FloodAware Chatbot
+# FloodAware – Flood Awareness Chatbot (CSC649 Group 01)
 
-Chatbot kesedaran banjir (Flask). Soalan dijawab dahulu daripada FAQ (`data/flood_faq.json`);
-jika tiada padanan, soalan dihantar kepada AI (Google Gemini).
+A flood awareness and safety chatbot designed for the Malaysian public. This system helps users access practical guidelines before, during, and after floods, emergency bag checklists, information about Temporary Evacuation Centres (Pusat Pemindahan Sementara – PPS), and official emergency contact numbers.
 
-## Cara jalankan
+## Group Members & Roles
 
-```bash
-pip install -r requirements.txt
-copy .env.example .env      # kemudian masukkan GEMINI_API_KEY anda dalam .env
-py app.py
-```
+| No | Name | Role | GitHub Username |
+|----|------|---------|-----------------|
+| 1 | Nur Dalili Husna binti Nordin | Project Leader (PM) | `@dalilinordinnn` |
+| 2 | Muhammad Ezzat Amir Bin Dzulkharnien | Frontend Developer | `@Muhammadezzatamir` |
+| 3 | Muhammad Amiruddin Bin Ahmad Zubir | Backend Developer / Model Integrator | `@Amirzubir` |
+| 4 | Nur Hayatie Izlyn Binti Hasri | Domain Specialist | `@Hayatieizlynn` |
 
-Buka http://127.0.0.1:5000
+## Key Features
 
-- API key percuma: https://aistudio.google.com/apikey
-- Tanpa API key, chatbot masih berfungsi menggunakan FAQ sahaja.
-- **Jangan commit fail `.env`** (sudah ada dalam `.gitignore`).
+- **Fast FAQ Search (`data/flood_faq.json`):** Answers frequently asked flood safety questions directly and accurately.
+- **AI Integration (Google Gemini API):** Answers flood-related questions that are not in the FAQ, using the context of the last 6 messages. It is bilingual (Bahasa Melayu & English) and filters out off-topic questions.
+- **Responsive Interface:** A modern UI with quick topic buttons, a *typing indicator*, and direct access to the **999** emergency hotline.
 
-## Ujian
+## Project Structure
 
-```bash
-py -m pytest -q
-```
+```text
+├── app.py                  # Flask server & /api/chat endpoint
+├── app/
+│   ├── templates/          # index.html
+│   └── static/             # CSS (style.css, chatbot.css) & JS
