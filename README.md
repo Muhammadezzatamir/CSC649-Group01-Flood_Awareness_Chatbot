@@ -1,69 +1,26 @@
 # FloodAware – Flood Awareness Chatbot (CSC649 Group 01)
 
-Chatbot kesedaran dan keselamatan banjir untuk rakyat Malaysia. Sistem ini membantu pengguna mendapatkan panduan praktikal **sebelum, semasa, dan selepas banjir**, senarai beg kecemasan, maklumat Pusat Pemindahan Sementara (PPS), serta talian kecemasan rasmi.
+A flood awareness and safety chatbot designed for the Malaysian public. This system helps users access practical guidelines before, during, and after floods, emergency bag checklists, information about Temporary Evacuation Centres (Pusat Pemindahan Sementara – PPS), and official emergency contact numbers.
 
-## Ahli Kumpulan & Peranan
+## Group Members & Roles
 
-| No | Nama | Peranan | GitHub Username |
+| No | Name | Role | GitHub Username |
 |----|------|---------|-----------------|
-| 1 | *(Isi nama)* | Project Leader (PM) | `@username` |
-| 2 | *(Isi nama)* | Frontend Developer | `@username` |
-| 3 | *(Isi nama)* | Backend Developer / Model Integrator | `@username` |
-| 4 | *(Isi nama)* | Domain Specialist | `@username` |
+| 1 | Nur Dalili Husna binti Nordin | Project Leader (PM) | `@dalilinordinnn` |
+| 2 | Muhammad Ezzat Amir Bin Dzulkharnien | Frontend Developer | `@Muhammadezzatamir` |
+| 3 | Muhammad Amiruddin Bin Ahmad Zubir | Backend Developer / Model Integrator | `@Amirzubir` |
+| 4 | Nur Hayatie Izlyn Binti Hasri | Domain Specialist | `@Hayatieizlynn` |
 
-## Ciri-Ciri Utama
+## Key Features
 
-- **Carian FAQ Pantas (`data/flood_faq.json`):** Menjawab soalan lazim keselamatan banjir secara terus dan tepat.
-- **Integrasi AI (Google Gemini API):** Menjawab soalan banjir yang tiada dalam FAQ dengan konteks 6 mesej terakhir, dwibahasa (Bahasa Melayu & English), serta menapis soalan luar topik.
-- **Antaramuka Responsif:** UI moden dengan butang topik pantas, *typing indicator*, dan akses terus talian kecemasan **999**.
+- **Fast FAQ Search (`data/flood_faq.json`):** Answers frequently asked flood safety questions directly and accurately.
+- **AI Integration (Google Gemini API):** Answers flood-related questions that are not in the FAQ, using the context of the last 6 messages. It is bilingual (Bahasa Melayu & English) and filters out off-topic questions.
+- **Responsive Interface:** A modern UI with quick topic buttons, a *typing indicator*, and direct access to the **999** emergency hotline.
 
-## Struktur Projek
+## Project Structure
 
 ```text
-├── app.py                  # Pelayan Flask & endpoint /api/chat
+├── app.py                  # Flask server & /api/chat endpoint
 ├── app/
 │   ├── templates/          # index.html
-│   └── static/             # CSS (style.css, chatbot.css) & JS (chatbot.js)
-├── src/
-│   ├── chatbot.py          # Enjin padanan FAQ tempatan
-│   └── ai_chatbot.py       # Integrasi Google Gemini API + fallback model
-├── data/
-│   └── flood_faq.json      # Dataset FAQ keselamatan banjir
-├── docs/                   # Dokumentasi seni bina & pelan projek
-└── tests/                  # Ujian unit (pytest) & senarai soalan ujian
-```
-
-## Cara Menjalankan Projek
-
-1. Pasang keperluan Python:
-   ```bash
-   pip install -r requirements.txt
-   ```
-2. Sediakan fail `.env` daripada templat:
-   ```bash
-   copy .env.example .env
-   ```
-   Masukkan `GEMINI_API_KEY` anda di dalam `.env` (dapatkan percuma di https://aistudio.google.com/apikey).
-   *(Nota: Tanpa API key, chatbot masih berfungsi menggunakan FAQ tempatan sahaja. Jangan commit fail `.env`.)*
-3. Jalankan pelayan Flask:
-   ```bash
-   py app.py
-   ```
-4. Buka pelayar web di `http://127.0.0.1:5000`.
-
-## Menjalankan Ujian (Testing)
-
-```bash
-py -m pytest -q
-```
-
-Rujuk juga senarai soalan ujian manual di [`tests/test_questions.md`](tests/test_questions.md).
-
-## Video Demonstrasi
-
-- **Pautan Video Demo (2–4 minit):** *(Masukkan pautan Google Drive / YouTube di sini)*
-
-## Dokumentasi Tambahan
-
-- [Seni Bina Sistem & Model (`docs/architecture.md`)](docs/architecture.md)
-- [Pelan Projek & Garis Masa (`docs/project_plan.md`)](docs/project_plan.md)
+│   └── static/             # CSS (style.css, chatbot.css) & JS
