@@ -1,28 +1,28 @@
-# Pelan Projek & Pengurusan Kumpulan (PM)
+# Project Plan & Group Management (PM)
 
-## 1. Pembahagian Peranan & Folder GitHub
+## 1. Role Allocation & GitHub Folders
 
-| Peranan | Tanggungjawab Utama | Folder / Fail GitHub |
-|---------|---------------------|----------------------|
-| **Project Leader (PM)** | Urus garis masa, GitHub Issues & Project Board, dokumentasi, soalan ujian, kompilasi slide & video demo | `README.md`, `docs/`, `tests/test_questions.md` |
-| **Frontend Developer** | Reka bentuk UI chatbot & integrasi dengan endpoint `/api/chat` | `app/templates/`, `app/static/` |
-| **Backend / Model Integrator** | Bangunkan API Flask, integrasi model Gemini, pengurusan prompt & ujian automatik | `app.py`, `src/`, `tests/test_ai_chatbot.py` |
-| **Domain Specialist** | Kumpul & susun dataset FAQ banjir, reka prompt domain, sediakan kes ujian ketepatan | `data/`, `tests/test_cases.md` |
+| Role | Main Responsibilities | GitHub Folder / File |
+|------|-----------------------|----------------------|
+| **Project Leader (PM)** | Manage the timeline, GitHub Issues & Project Board, documentation, test questions, and compile the slides & demo video | `README.md`, `docs/`, `tests/test_questions.md` |
+| **Frontend Developer** | Design the chatbot UI and integrate it with the `/api/chat` endpoint | `app/templates/`, `app/static/` |
+| **Backend / Model Integrator** | Build the Flask API, integrate the Gemini model, manage prompts & automated tests | `app.py`, `src/`, `tests/test_ai_chatbot.py` |
+| **Domain Specialist** | Collect & organise the flood FAQ dataset, design domain prompts, prepare accuracy test cases | `data/`, `tests/test_cases.md` |
 
-## 2. Garis Masa Projek (*Timeline*)
+## 2. Project Timeline
 
-| Minggu | Tugasan Utama | Status |
-|--------|---------------|--------|
-| Minggu 1 | Penetapan domain banjir, penciptaan repositori GitHub & struktur folder | Selesai |
-| Minggu 2 | Pembangunan UI asas & pengumpulan dataset `flood_faq.json` | Selesai |
-| Minggu 3 | Integrasi backend Flask, logik padanan FAQ & ujian unit awal | Selesai |
-| Minggu 4 | Naik taraf UI moden & integrasi AI (Google Gemini API) | Selesai |
-| Minggu 5 | Pengujian menyeluruh, UX Peer Review, penyediaan slide (16–25) & rakaman demo | Sedang Berjalan |
+| Week | Main Tasks | Status |
+|------|------------|--------|
+| Week 1 | Set the flood domain, create the GitHub repository & folder structure | Completed |
+| Week 2 | Build the basic UI & collect the `flood_faq.json` dataset | Completed |
+| Week 3 | Flask backend integration, FAQ matching logic & initial unit tests | Completed |
+| Week 4 | Modern UI upgrade & AI integration (Google Gemini API) | Completed |
+| Week 5 | Comprehensive testing, UX Peer Review, prepare slides (16–25) & record the demo | In Progress |
 
-## 3. Senarai Semak Bukti GitHub (Untuk Slide #13)
+## 3. GitHub Evidence Checklist (For Slide #13)
 
-- [ ] Semua ahli kumpulan mempunyai sekurang-kurangnya 2–3 *commit* yang bermakna.
-- [ ] Setiap tugasan menggunakan *branch* dan *Pull Request (PR)* sebelum digabung ke `main`.
-- [ ] GitHub Issues & Project Board dikemas kini (To Do / In Progress / Done).
-- [ ] Tangkapan skrin (*screenshot*) *Contributors graph*, senarai PR, dan Project Board dimasukkan ke dalam slide.
-- [ ] Pautan video demo (2–4 minit) diletakkan dalam `README.md` dan slide.
+- [ ] Every group member has at least 2–3 meaningful *commits*.
+- [ ] Each task uses a *branch* and a *Pull Request (PR)* before being merged into `main`.
+- [ ] GitHub Issues & Project Board are kept up to date (To Do / In Progress / Done).
+- [ ] *Screenshots* of the *Contributors graph*, the PR list and the Project Board are included in the slides.
+- [ ] The demo video link (2–4 minutes) is placed in `README.md` and the slides.
