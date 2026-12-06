@@ -1,3 +1,5 @@
+
+
 # FloodAware – Flood Awareness Chatbot (CSC649 Group 01)
 
 A flood awareness and safety chatbot designed for the Malaysian public. This system helps users access practical guidelines before, during, and after floods, emergency bag checklists, information about Temporary Evacuation Centres (Pusat Pemindahan Sementara – PPS), and official emergency contact numbers.
@@ -17,6 +19,11 @@ A flood awareness and safety chatbot designed for the Malaysian public. This sys
 - **AI Integration (Google Gemini API):** Answers flood-related questions that are not in the FAQ, using the context of the last 6 messages. It is bilingual (Bahasa Melayu & English) and filters out off-topic questions.
 - **Responsive Interface:** A modern UI with quick topic buttons, a *typing indicator*, and direct access to the **999** emergency hotline.
 
+
+## Demo Video
+
+[![FloodAware Demo](https://img.youtube.com/vi/WBbt8elbsAE/0.jpg)](https://youtu.be/WBbt8elbsAE)
+
 ## Project Structure
 
 ```text
@@ -24,3 +31,6 @@ A flood awareness and safety chatbot designed for the Malaysian public. This sys
 ├── app/
 │   ├── templates/          # index.html
 │   └── static/             # CSS (style.css, chatbot.css) & JS
+
+
+
